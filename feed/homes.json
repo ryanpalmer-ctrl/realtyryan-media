@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:24+00:00",
+ "updated": "2026-12-26T22:34+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -243,9 +243,9 @@
    "specs": "Six residences",
    "price": "Low $2Ms",
    "num": 2200000,
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/sedgefield-skyline.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/melbourne-plan.jpg",
    "rendering": false,
-   "tag": "The view over Sedgefield",
+   "tag": "Illustration",
    "sites": 6,
    "unit": "Residence",
    "blurb": "Six new residences planned for Sedgefield, with rooftop city views.",

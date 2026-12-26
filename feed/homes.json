@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:18+00:00",
+ "updated": "2026-12-26T21:25+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -138,6 +138,18 @@
  ],
  "upcoming": [
   {
+   "a": "2001 Radcliffe Ave",
+   "builder": "BAAS",
+   "where": "Myers Park",
+   "specs": "New construction",
+   "price": "Around $7M",
+   "num": 7000000,
+   "img": "",
+   "rendering": false,
+   "tag": "",
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%202001%20Radcliffe%20Ave."
+  },
+  {
    "a": "626 Shelton St",
    "builder": "KEEN",
    "where": "Mammoth Oaks",
@@ -146,6 +158,7 @@
    "num": 3999000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-shelton.jpg",
    "rendering": false,
+   "tag": "",
    "href": "https://626shelton.com/"
   },
   {
@@ -157,6 +170,7 @@
    "num": 3500000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-poindexter.jpg",
    "rendering": true,
+   "tag": "",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20924%20Poindexter%20Dr."
   },
   {
@@ -168,6 +182,7 @@
    "num": 3500000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-shoreline.jpg",
    "rendering": true,
+   "tag": "",
    "href": "https://240shoreline.com/"
   },
   {
@@ -179,6 +194,7 @@
    "num": 3200000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-mayfield.jpg",
    "rendering": true,
+   "tag": "",
    "href": "https://3208mayfield.com/"
   },
   {
@@ -190,18 +206,8 @@
    "num": 3200000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-fielding.jpg",
    "rendering": true,
+   "tag": "",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%203526%20Fielding%20Ave."
-  },
-  {
-   "a": "646 Marsh Rd",
-   "builder": "KEEN",
-   "where": "Sedgefield",
-   "specs": "New construction",
-   "price": "High $2Ms",
-   "num": 2800000,
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-marsh-646.jpg",
-   "rendering": true,
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20646%20Marsh%20Rd."
   },
   {
    "a": "401 Hollis Rd",
@@ -212,40 +218,20 @@
    "num": 2500000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-hollis.jpg",
    "rendering": true,
+   "tag": "",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20401%20Hollis%20Rd."
   },
   {
-   "a": "665 Melbourne Ct",
+   "a": "Cedar Ln Homes",
    "builder": "KEEN",
-   "where": "Sedgefield",
-   "specs": "New construction, corner lot",
-   "price": "Low $2Ms",
-   "num": 2200000,
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-melbourne-665.jpg",
-   "rendering": true,
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20665%20Melbourne%20Ct."
-  },
-  {
-   "a": "651 Melbourne Ct",
-   "builder": "KEEN",
-   "where": "Sedgefield",
-   "specs": "New construction",
-   "price": "Low $2Ms",
-   "num": 2200000,
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-melbourne-651.jpg",
-   "rendering": true,
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20651%20Melbourne%20Ct."
-  },
-  {
-   "a": "657 Melbourne Ct",
-   "builder": "KEEN",
-   "where": "Sedgefield",
-   "specs": "New construction",
-   "price": "Low $2Ms",
-   "num": 2200000,
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-melbourne-657.jpg",
-   "rendering": true,
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20657%20Melbourne%20Ct."
+   "where": "Charlotte 28226",
+   "specs": "Four new homes",
+   "price": "$2.3M to $2.6M",
+   "num": 2300000,
+   "img": "",
+   "rendering": false,
+   "tag": "",
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Cedar%20Ln%20Homes."
   },
   {
    "a": "4805 Murrayhill Rd",
@@ -256,29 +242,20 @@
    "num": 1600000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/murrayhill-color.jpg",
    "rendering": true,
+   "tag": "",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%204805%20Murrayhill%20Rd."
   },
   {
-   "a": "2001 Radcliffe Ave",
-   "builder": "BAAS",
-   "where": "Myers Park",
-   "specs": "New construction",
-   "price": "",
-   "num": 0,
-   "img": "",
-   "rendering": false,
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%202001%20Radcliffe%20Ave."
-  },
-  {
-   "a": "Cedar Ln Homesites",
+   "a": "Marsh & Melbourne",
    "builder": "KEEN",
-   "where": "Charlotte 28226",
-   "specs": "Build to suit",
-   "price": "",
+   "where": "Sedgefield",
+   "specs": "Six homes in three duets",
+   "price": "Pricing soon",
    "num": 0,
-   "img": "",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/sedgefield-skyline.jpg",
    "rendering": false,
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Cedar%20Ln%20Homesites."
+   "tag": "The view over Sedgefield",
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Marsh%20%26%20Melbourne."
   }
  ],
  "sold": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:04+00:00",
+ "updated": "2026-12-26T22:06+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -144,9 +144,9 @@
    "specs": "New construction",
    "price": "Around $7M",
    "num": 7000000,
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/lot-radcliffe.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/logo-baas-card.jpg",
    "rendering": false,
-   "tag": "The lot",
+   "tag": "",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%202001%20Radcliffe%20Ave."
   },
   {
@@ -224,16 +224,16 @@
   {
    "a": "Cedar Lane",
    "builder": "KEEN",
-   "where": "Charlotte",
+   "where": "Mammoth Oaks",
    "specs": "Four home sites",
    "price": "Mid $2Ms",
    "num": 2500000,
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/cedar-sites.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/cedar-plan.jpg",
    "rendering": false,
-   "tag": "Planned home sites",
+   "tag": "Concept plan",
    "sites": 4,
    "unit": "Home site",
-   "blurb": "Four new homes planned on Cedar Lane.",
+   "blurb": "Four new homes coming to Mammoth Oaks, near SouthPark.",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Cedar%20Lane."
   },
   {
@@ -248,7 +248,7 @@
    "tag": "The view over Sedgefield",
    "sites": 6,
    "unit": "Residence",
-   "blurb": "Six residences planned in Sedgefield, with rooftop city views.",
+   "blurb": "Six new residences coming to Sedgefield, with rooftop city views.",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Melbourne%20and%20Marsh."
   },
   {

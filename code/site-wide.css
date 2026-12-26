@@ -103,4 +103,14 @@ section:is(#rrx,section)>div.newsletter-signup.newsletter-signup{padding-bottom:
 .custom-form.redesign:not(#_) .custom-form__submit-btn{height:54px!important;margin:0!important;padding:0 34px!important;background:#ed2127!important;border:0!important;border-radius:0!important;color:#fff!important;font:500 16px/54px Roboto,sans-serif!important;letter-spacing:0!important;text-transform:none!important;}
 .custom-form.redesign:not(#_) .custom-form__submit-btn:hover{background:#231f20!important;}
 @media(max-width:760px){.custom-form.redesign:not(#_) .custom-form__container,.custom-form.redesign:not(#_) .custom-form__form-row{grid-template-columns:1fr!important;}.custom-form.redesign:not(#_) .custom-form__submit-btn{width:100%!important;}}
+/* footer 12/26: one slim line, white, same on every page */
+footer#global-footer#global-footer,footer#global-footer#global-footer .container,footer#global-footer#global-footer .footer-wrap,footer#global-footer#global-footer .rrf{background:#fff!important;}
+footer#global-footer#global-footer .rrf{display:flex;flex-wrap:wrap;align-items:center;gap:18px 34px;padding:26px clamp(20px,4vw,64px)!important;border-top:1px solid #ddd6cc;}
+footer#global-footer#global-footer .rrf-top,footer#global-footer#global-footer .rrf-end{display:contents;}
+footer#global-footer#global-footer .rrf p.rrf-name{display:none!important;}
+footer#global-footer#global-footer .rrf-end>p:first-child{order:1;}footer#global-footer#global-footer .rrf p.rrf-who{order:2;flex:1 1 420px;font-size:12px!important;color:#6b6462!important;}
+footer#global-footer#global-footer .rrf p.rrf-con{order:3;gap:8px 24px!important;}footer#global-footer#global-footer .rrf p.rrf-con a{font-size:14px!important;}
+footer#global-footer#global-footer .rrf p.rrf-legal{order:4;gap:16px!important;}footer#global-footer#global-footer .rrf .rrf-legal a{font-size:12px!important;color:#6b6462!important;}
+footer#global-footer#global-footer .rrf img.rrf-logo{width:44px!important;height:44px!important;}footer#global-footer#global-footer .rrf img.rrf-eho{height:22px!important;opacity:.6;}
+@media(max-width:760px){footer#global-footer#global-footer .rrf{flex-direction:column;gap:16px;padding:32px 24px 100px!important;}footer#global-footer#global-footer .rrf p.rrf-who{flex:none;text-align:center!important;max-width:30em;}footer#global-footer#global-footer .rrf p.rrf-con{order:1;display:flex!important;justify-content:center;gap:4px 22px!important;}footer#global-footer#global-footer .rrf p.rrf-con a{padding:4px 0!important;}footer#global-footer#global-footer .rrf p.rrf-legal{justify-content:center;}}
 /* RR 2027 END */

@@ -43,33 +43,35 @@ body:has(#lp-consent-banner) .rr-hero-in{bottom:92px!important;}body:has(#lp-con
 @media(max-width:760px){#lp-consent-banner{flex-direction:column!important;align-items:stretch!important;gap:8px!important;padding:9px 14px 11px!important;}#lp-consent-banner .lp-consent-banner__text{font-size:11.5px!important;line-height:1.3!important;}#lp-consent-banner .lp-consent-banner__button{flex:1 1 auto!important;padding:0 6px!important;height:36px!important;}}
 /* header: charcoal in place of black */
 nav#global-navbar#global-navbar.scroll{background:#231f20!important;background-color:#231f20!important;}
-/* footer */
-footer#global-footer{background:#1b1617!important;color:#fff!important;}
-footer#global-footer .footer{background:transparent!important;padding:0!important;position:relative!important;overflow:hidden!important;}
+/* slide-out menu */
+#global-sidemenu.sidemenu{background:#231f20!important;}
+#global-sidemenu.sidemenu .title{font:400 18px/1.4 Roboto,sans-serif!important;text-transform:none!important;letter-spacing:0!important;opacity:.7!important;}
+#global-sidemenu.sidemenu .option{margin:0!important;}
+#global-sidemenu.sidemenu .option a{font:400 clamp(38px,3.6vw,56px)/1.18 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;letter-spacing:.01em!important;color:#fff!important;}
+#global-sidemenu.sidemenu .option a:hover{color:#ed2127!important;}
+/* footer: minimal, same on every page */
+footer#global-footer{background:#f5f1e9!important;color:#231f20!important;}
+footer#global-footer .footer{background:transparent!important;padding:0!important;}
 footer#global-footer .container{max-width:none!important;width:100%!important;padding:0!important;}
 footer#global-footer .container>h3,footer#global-footer .info-wrap,footer#global-footer .images_box,footer#global-footer .second_text_footer,footer#global-footer .info-privacy{display:none!important;}
 footer#global-footer .text_footer{margin:0!important;padding:0!important;display:block!important;text-align:left!important;}
 footer#global-footer .luxury-text,footer#global-footer .luxury-text p{columns:auto!important;}
-footer#global-footer .rrf a:before,footer#global-footer .rrf a:after{display:none!important;}
 footer#global-footer .luxury-text{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;}
-footer#global-footer .rrf{position:relative;padding:29vw clamp(20px,4vw,64px) 40px;background:linear-gradient(180deg,rgba(27,22,23,0) 0,rgba(27,22,23,.05) 20vw,rgba(27,22,23,.82) 42vw,#1b1617 52vw),url(https://ryanpalmer-ctrl.github.io/realtyryan-media/img/footer-dusk.jpg) center top/100% auto no-repeat,#1b1617;}
-footer#global-footer .rrf p,footer#global-footer .rrf a,footer#global-footer .rrf span{margin:0!important;color:#fff!important;letter-spacing:0!important;text-transform:none!important;font-family:Roboto,sans-serif!important;font-size:17px!important;line-height:1.5!important;text-align:left!important;}
-footer#global-footer .rrf a{text-decoration:none!important;border:0!important;box-shadow:none!important;background:none!important;display:block!important;width:fit-content!important;transition:color .2s!important;}
+footer#global-footer .rrf{padding:clamp(44px,4vw,68px) clamp(20px,4vw,64px) 40px;}
+footer#global-footer .rrf p,footer#global-footer .rrf a{margin:0!important;color:#231f20!important;letter-spacing:0!important;text-transform:none!important;font-family:Roboto,sans-serif!important;font-size:18px!important;line-height:1.5!important;text-align:left!important;}
+footer#global-footer .rrf a{text-decoration:none!important;border:0!important;box-shadow:none!important;background:none!important;display:inline-block!important;}
+footer#global-footer .rrf a:before,footer#global-footer .rrf a:after{display:none!important;}
 footer#global-footer .rrf a:hover{text-decoration:underline!important;text-decoration-color:#ed2127!important;text-decoration-thickness:2px!important;text-underline-offset:6px!important;}
-footer#global-footer .rrf p.rrf-name{font:400 22.1vw/.8 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;letter-spacing:-.01em!important;white-space:nowrap!important;margin:0 0 clamp(40px,5vw,88px) -.066em!important;}
-footer#global-footer .rrf-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.5fr);gap:40px 32px;padding-bottom:clamp(48px,5vw,84px);}
-footer#global-footer .rrf-cols p>*{padding:6px 0!important;}
-footer#global-footer .rrf .rrf-cols>p:not(.rrf-con)>a{font-size:20px!important;}
-footer#global-footer .rrf .rrf-con span{display:block!important;}
-footer#global-footer .rrf a.rrf-tel{font:400 clamp(44px,3.8vw,64px)/1 "Barlow Condensed",sans-serif!important;padding:0 0 12px!important;}
-footer#global-footer .rrf-end{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:28px;align-items:center;}
-footer#global-footer .rrf img.rrf-logo{width:72px!important;height:72px!important;margin:0!important;filter:none!important;display:block!important;}
-footer#global-footer .rrf p.rrf-who{font-size:14px!important;line-height:1.6!important;color:rgba(255,255,255,.78)!important;}
-footer#global-footer .rrf p.rrf-legal{display:flex!important;align-items:center!important;gap:26px!important;}
-footer#global-footer .rrf .rrf-legal a{font-size:14px!important;}
-footer#global-footer .rrf img.rrf-eho{height:34px!important;width:auto!important;margin:0!important;filter:brightness(0) invert(1)!important;}
-@media(max-width:1000px){footer#global-footer .rrf-cols{grid-template-columns:repeat(3,minmax(0,1fr));}footer#global-footer .rrf .rrf-con{grid-column:1/-1;order:-1;}footer#global-footer .rrf-end{grid-template-columns:72px minmax(0,1fr);}footer#global-footer .rrf p.rrf-legal{grid-column:1/-1;}}
-@media(max-width:760px){footer#global-footer .rrf p.rrf-name{font-size:21.2vw!important;}footer#global-footer .rrf{padding:78vw 20px 110px;background:linear-gradient(180deg,rgba(27,22,23,0) 0,rgba(27,22,23,.05) 52vw,rgba(27,22,23,.85) 88vw,#1b1617 100vw),url(https://ryanpalmer-ctrl.github.io/realtyryan-media/img/footer-dusk-m.jpg) center top/auto 100vw no-repeat,#1b1617;}footer#global-footer .rrf-cols{grid-template-columns:1fr 1fr;gap:32px 20px;}footer#global-footer .rrf .rrf-cols>p:not(.rrf-con)>a{font-size:18px!important;}footer#global-footer .rrf a.rrf-tel{font-size:52px!important;}footer#global-footer .rrf-cols>p:nth-child(3){grid-column:1/-1;display:flex!important;gap:24px!important;}footer#global-footer .rrf-end{gap:20px;align-items:start;}}
+footer#global-footer .rrf-top{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;}
+footer#global-footer .rrf p.rrf-name{font:400 clamp(44px,3.6vw,60px)/1 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;}
+footer#global-footer .rrf p.rrf-con{display:flex!important;flex-wrap:wrap!important;gap:10px clamp(24px,2.8vw,44px)!important;}
+footer#global-footer .rrf-end{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:24px;align-items:center;margin-top:clamp(32px,3vw,48px);}
+footer#global-footer .rrf img.rrf-logo{width:70px!important;height:70px!important;margin:0!important;filter:none!important;display:block!important;}
+footer#global-footer .rrf p.rrf-who{font-size:13px!important;line-height:1.65!important;color:#5d5657!important;}
+footer#global-footer .rrf p.rrf-legal{display:flex!important;align-items:center!important;gap:22px!important;}
+footer#global-footer .rrf .rrf-legal a{font-size:13px!important;color:#5d5657!important;}
+footer#global-footer .rrf img.rrf-eho{height:30px!important;width:auto!important;margin:0!important;filter:brightness(0)!important;opacity:.75;}
+@media(max-width:760px){footer#global-footer .rrf{padding:44px 20px 104px;}footer#global-footer .rrf-top{display:block;}footer#global-footer .rrf p.rrf-name{margin:0 0 14px!important;font-size:52px!important;}footer#global-footer .rrf p.rrf-con{display:grid!important;gap:4px!important;}footer#global-footer .rrf p.rrf-con a{padding:5px 0!important;width:fit-content!important;}footer#global-footer .rrf-end{grid-template-columns:70px minmax(0,1fr);gap:20px;align-items:start;}footer#global-footer .rrf p.rrf-legal{grid-column:1/-1;}}
 .rr .rr-logos{gap:0!important;}
 .newsletter-signup .lp-container-custom{max-width:none!important;margin:0!important;}
 section:is(#rrx,section)>div.newsletter-signup.newsletter-signup{padding-bottom:clamp(64px,6.7vw,120px)!important;}

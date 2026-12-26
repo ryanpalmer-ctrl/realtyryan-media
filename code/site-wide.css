@@ -118,4 +118,13 @@ footer#global-footer#global-footer .rrf img.rrf-logo{width:44px!important;height
 /* Ryan 12/26: no RR loading screen. Keep it rendered (not display:none): LP starts page animations when it finishes moving */
 div#global-loader{visibility:hidden!important;pointer-events:none!important;transition-duration:.01s!important;}
 div#global-loader *{visibility:hidden!important;}
+/* phones and tablets, every page: no bar, no logo, only the round menu button (Ryan 12/26) */
+@media(max-width:1024px){html body nav#global-navbar#global-navbar{background:transparent!important;background-color:transparent!important;box-shadow:none!important;border:0!important;pointer-events:none!important}html body nav#global-navbar#global-navbar .logo,html body nav#global-navbar#global-navbar .navigation{display:none!important}html body nav#global-navbar#global-navbar .navbar{justify-content:flex-end!important}
+html body nav#global-navbar#global-navbar .header__container,html body nav#global-navbar#global-navbar .navbar,html body nav#global-navbar#global-navbar .header{padding-top:0!important;padding-bottom:0!important;min-height:0!important;height:auto!important}
+html body nav#global-navbar#global-navbar .buttons-wrapper{position:fixed!important;top:18px!important;right:clamp(16px,3vw,44px)!important;margin:0!important;padding:0!important;pointer-events:auto!important}
+html body nav#global-navbar#global-navbar .hamburger{width:50px!important;height:50px!important;margin:0!important;padding:0!important;border-radius:50%!important;background:#fff!important;border:0!important;box-shadow:0 1px 10px rgba(35,31,32,.14)!important;display:grid!important;place-items:center!important}
+html body nav#global-navbar#global-navbar .hamburger__bars{width:20px!important;position:relative!important;left:auto!important;top:auto!important;margin:0!important;transform:none!important;background:#231f20!important}html body nav#global-navbar#global-navbar .hamburger__bars:before,html body nav#global-navbar#global-navbar .hamburger__bars:after{width:20px!important;background:#231f20!important}}
+@media(max-width:1024px){html body nav#global-navbar#global-navbar.scroll{background:transparent!important;background-color:transparent!important;box-shadow:none!important}}
+/* iPhones turn the office number into a link by themselves; keep it the size of the line it sits in */
+footer#global-footer#global-footer .rrf p.rrf-who a{font-size:12px!important;line-height:inherit!important;color:#6b6462!important;display:inline!important;white-space:nowrap!important;}
 /* RR 2027 END */

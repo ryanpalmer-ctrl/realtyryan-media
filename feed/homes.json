@@ -1,0 +1,285 @@
+{
+ "updated": "2026-12-26T21:18+00:00",
+ "sale": [
+  {
+   "id": "CAR4439530",
+   "a": "3321 Auburn Avenue",
+   "where": "Sedgefield, Charlotte",
+   "specs": "5 bed · 7 bath · 4,523 sq ft",
+   "price": "$2,750,000",
+   "num": 2750000,
+   "status": "For Sale",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/auburn.jpg",
+   "rendering": false,
+   "href": "https://3321auburnave.com/"
+  },
+  {
+   "id": "CAR4433009",
+   "a": "4420 Castleton Road",
+   "where": "Cotswold, Charlotte",
+   "specs": "4 bed · 5 bath · 3,674 sq ft",
+   "price": "$1,695,500",
+   "num": 1695500,
+   "status": "For Sale",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4433009.jpg",
+   "rendering": false,
+   "href": "https://www.realtyryan.com/home-search/listings/4433009"
+  },
+  {
+   "id": "CAR4433005",
+   "a": "4424 Castleton Road",
+   "where": "Cotswold, Charlotte",
+   "specs": "4 bed · 6 bath · 3,741 sq ft",
+   "price": "$1,695,500",
+   "num": 1695500,
+   "status": "For Sale",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4433005.jpg",
+   "rendering": false,
+   "href": "https://www.realtyryan.com/home-search/listings/4433005"
+  },
+  {
+   "id": "CAR4450455",
+   "a": "21600 Rio Oro Drive",
+   "where": "Bahia Bay, Cornelius",
+   "specs": "Land",
+   "price": "$1,300,000",
+   "num": 1300000,
+   "status": "Coming Soon",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4450455.jpg",
+   "rendering": false,
+   "href": "https://www.realtyryan.com/home-search/listings/4450455"
+  },
+  {
+   "id": "CAR4441732",
+   "a": "6671 Fox Ridge Circle",
+   "where": "Park Creek, Davidson",
+   "specs": "3 bed · 4 bath · 3,641 sq ft",
+   "price": "$850,000",
+   "num": 850000,
+   "status": "For Sale",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/fox-ridge.jpg",
+   "rendering": false,
+   "href": "https://6671foxridge.com/"
+  }
+ ],
+ "contract": [
+  {
+   "id": "CAR4435763",
+   "a": "3320 Mayfield Avenue",
+   "where": "Sedgefield, Charlotte",
+   "specs": "5 bed · 5 bath · 4,716 sq ft",
+   "price": "$3,200,000",
+   "num": 3200000,
+   "status": "Under Contract",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4435763.jpg",
+   "rendering": false,
+   "href": "https://www.realtyryan.com/home-search/listings/4435763"
+  },
+  {
+   "id": "CAR4440744",
+   "a": "1115 Clawson Court",
+   "where": "Charlotte, 28209",
+   "specs": "4 bed · 5 bath · 4,144 sq ft",
+   "price": "$2,275,000",
+   "num": 2275000,
+   "status": "Under Contract",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/clawson.jpg",
+   "rendering": false,
+   "href": "https://1115clawson.com/"
+  },
+  {
+   "id": "CAR4426720",
+   "a": "Penthouse 280",
+   "where": "Rosewood at Providence, Charlotte",
+   "specs": "3 bed · 4 bath · 2,588 sq ft",
+   "price": "$1,925,000",
+   "num": 1925000,
+   "status": "Under Contract",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/rosewood.jpg",
+   "rendering": false,
+   "href": "https://penthouse280.com/"
+  },
+  {
+   "id": "CAR4420198",
+   "a": "4320 Tournette Drive",
+   "where": "Ridgecrest, Indian Land",
+   "specs": "5 bed · 4 bath · 3,541 sq ft",
+   "price": "$899,000",
+   "num": 899000,
+   "status": "Under Contract",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4420198.jpg",
+   "rendering": false,
+   "href": "https://www.realtyryan.com/home-search/listings/4420198"
+  },
+  {
+   "id": "CAR4440530",
+   "a": "14125 Clearvale Drive",
+   "where": "Mint Hill, 28227",
+   "specs": "4 bed · 3 bath · 2,316 sq ft",
+   "price": "$625,000",
+   "num": 625000,
+   "status": "Under Contract",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/clearvale.jpg",
+   "rendering": false,
+   "href": "https://14125clearvale.com/"
+  },
+  {
+   "id": "CAR4440732",
+   "a": "4309 The Plaza",
+   "where": "Approved fourplex, Charlotte 28205",
+   "specs": "Land",
+   "price": "$360,000",
+   "num": 360000,
+   "status": "Under Contract",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/plaza-4309.jpg",
+   "rendering": false,
+   "href": "https://4309theplaza.com/"
+  }
+ ],
+ "upcoming": [
+  {
+   "a": "626 Shelton St",
+   "builder": "KEEN",
+   "where": "Mammoth Oaks",
+   "specs": "5 bed · 6,835 sq ft · pool",
+   "price": "$3,999,000",
+   "num": 3999000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-shelton.jpg",
+   "rendering": false,
+   "href": "https://626shelton.com/"
+  },
+  {
+   "a": "924 Poindexter Dr",
+   "builder": "KEEN",
+   "where": "Freedom Park",
+   "specs": "4 bed · 5,754 sq ft",
+   "price": "Mid $3Ms",
+   "num": 3500000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-poindexter.jpg",
+   "rendering": true,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20924%20Poindexter%20Dr."
+  },
+  {
+   "a": "240 Shoreline Loop",
+   "builder": "Hunt Homes",
+   "where": "Lake Norman, Mooresville",
+   "specs": "Sakora plan",
+   "price": "Mid $3Ms",
+   "num": 3500000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-shoreline.jpg",
+   "rendering": true,
+   "href": "https://240shoreline.com/"
+  },
+  {
+   "a": "3208 Mayfield Ave",
+   "builder": "KEEN",
+   "where": "Sedgefield",
+   "specs": "5 bed · 5,162 sq ft",
+   "price": "Low $3Ms",
+   "num": 3200000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-mayfield.jpg",
+   "rendering": true,
+   "href": "https://3208mayfield.com/"
+  },
+  {
+   "a": "3526 Fielding Ave",
+   "builder": "Brancer",
+   "where": "Providence Park",
+   "specs": "5 bed · 4,933 sq ft",
+   "price": "Low $3Ms",
+   "num": 3200000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-fielding.jpg",
+   "rendering": true,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%203526%20Fielding%20Ave."
+  },
+  {
+   "a": "646 Marsh Rd",
+   "builder": "KEEN",
+   "where": "Sedgefield",
+   "specs": "New construction",
+   "price": "High $2Ms",
+   "num": 2800000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-marsh-646.jpg",
+   "rendering": true,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20646%20Marsh%20Rd."
+  },
+  {
+   "a": "401 Hollis Rd",
+   "builder": "KEEN",
+   "where": "Sedgefield",
+   "specs": "5 bed · 6,150 sq ft · 0.46 acre",
+   "price": "Mid $2Ms",
+   "num": 2500000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-hollis.jpg",
+   "rendering": true,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20401%20Hollis%20Rd."
+  },
+  {
+   "a": "665 Melbourne Ct",
+   "builder": "KEEN",
+   "where": "Sedgefield",
+   "specs": "New construction, corner lot",
+   "price": "Low $2Ms",
+   "num": 2200000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-melbourne-665.jpg",
+   "rendering": true,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20665%20Melbourne%20Ct."
+  },
+  {
+   "a": "651 Melbourne Ct",
+   "builder": "KEEN",
+   "where": "Sedgefield",
+   "specs": "New construction",
+   "price": "Low $2Ms",
+   "num": 2200000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-melbourne-651.jpg",
+   "rendering": true,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20651%20Melbourne%20Ct."
+  },
+  {
+   "a": "657 Melbourne Ct",
+   "builder": "KEEN",
+   "where": "Sedgefield",
+   "specs": "New construction",
+   "price": "Low $2Ms",
+   "num": 2200000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/up-melbourne-657.jpg",
+   "rendering": true,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20657%20Melbourne%20Ct."
+  },
+  {
+   "a": "4805 Murrayhill Rd",
+   "builder": "Brancer",
+   "where": "Selwyn Park",
+   "specs": "5 bed · 3,870 sq ft",
+   "price": "$1.6Ms",
+   "num": 1600000,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/murrayhill-color.jpg",
+   "rendering": true,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%204805%20Murrayhill%20Rd."
+  },
+  {
+   "a": "2001 Radcliffe Ave",
+   "builder": "BAAS",
+   "where": "Myers Park",
+   "specs": "New construction",
+   "price": "",
+   "num": 0,
+   "img": "",
+   "rendering": false,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%202001%20Radcliffe%20Ave."
+  },
+  {
+   "a": "Cedar Ln Homesites",
+   "builder": "KEEN",
+   "where": "Charlotte 28226",
+   "specs": "Build to suit",
+   "price": "",
+   "num": 0,
+   "img": "",
+   "rendering": false,
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Cedar%20Ln%20Homesites."
+  }
+ ],
+ "sold": []
+}

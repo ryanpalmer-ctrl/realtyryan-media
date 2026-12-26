@@ -83,4 +83,5 @@ footer#global-footer .socials_zone a *,footer#global-footer .socials_zone a:befo
 @media(max-width:900px){footer#global-footer .info-wrap .agent_box{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 20px!important;}footer#global-footer .luxury-text p{columns:1;}}
 @media(max-width:560px){footer#global-footer .info-wrap .agent_box{grid-template-columns:1fr!important;gap:18px!important;}footer#global-footer .first_text_footer{grid-template-columns:1fr!important;}footer#global-footer .luxury-text,footer#global-footer .luxury-text p{font-size:12.5px!important;}footer#global-footer .info-privacy__row{flex-direction:column!important;align-items:flex-start!important;}footer#global-footer .form-col--socials{order:-1!important;}footer#global-footer .footer{padding-bottom:88px!important;}}
 footer#global-footer .info-wrap .info-wrap-contact_zone:nth-child(3) p:not(.contact_title){text-transform:capitalize!important;}
+.newsletter-signup .lp-container-custom{max-width:none!important;margin:0!important;}
 /* RR 2027 END */

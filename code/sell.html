@@ -34,7 +34,7 @@
 .rr-card,.rr-up{display:block}
 .rr-pic{position:relative;display:block;overflow:hidden;background:var(--sand)}
 .rr-pic img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
-.rr-big .rr-pic img{aspect-ratio:21/10}
+.rr-big .rr-pic img{aspect-ratio:16/9;object-position:50% 20%}
 .rr-card:hover img,.rr-up:hover img{transform:scale(1.025)}
 .rr-pic em{position:absolute;left:0;bottom:0;padding:7px 12px;background:#fff;color:var(--ink);font-style:normal;font-weight:500;font-size:14px;line-height:1.1}
 .rr-row{display:flex;justify-content:space-between;gap:4px 24px;flex-wrap:wrap}
@@ -242,6 +242,10 @@
 @media(max-width:760px){.rr .rr-noimg{grid-template-columns:1fr}.rr-noimg b{font-size:58px}.rr-noimg b.rr-price{text-align:left}.rr .rr-noimg .rr-go{justify-self:start;margin-top:8px}.rr-band .rr-noimg:first-child+:nth-last-child(odd) .rr-pic img,.rr-band .rr-grid:has(.rr-noimg:not(:first-child))>:first-child:nth-last-child(even) .rr-pic img{aspect-ratio:3/2}.rr-band .rr-row b{font-size:31px!important}}
 .rr .rr-duet{grid-column:1/-1}.rr-duet .rr-pic img{aspect-ratio:21/10;object-position:50% 12%}.rr-duet .rr-say{display:block;max-width:34em;font-size:clamp(17px,1.5vw,22px);line-height:1.5;margin-top:10px}
 @media(max-width:760px){.rr-grid>.rr-also{grid-column:1/-1}}
+/* 12/26 "I'm Ryan" intro */
+.rr-id>img{height:min(88vh,860px)}.rr .rr-id p{max-width:29em}.rr-id-f{display:flex;gap:18px 44px;flex-wrap:wrap;margin-top:28px}.rr-id-f span{font-size:15px;line-height:1.4}.rr-id-f b{display:block;font:400 clamp(28px,2.6vw,42px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:5px}.rr-id small{display:block;margin-top:26px;font-size:14px;line-height:1.5;opacity:.85}
+@media(max-width:760px){.rr-id{display:block;padding:0 0 22px;position:relative}.rr-id>img{width:100%;height:92vw;object-position:50% 0}.rr-id:before{content:"";position:absolute;left:0;right:0;top:42vw;height:50.5vw;background:linear-gradient(180deg,rgba(35,31,32,0),#231f20)}.rr-id-t{position:relative;margin-top:-23vw;padding:0 var(--g)}.rr-id h1{font-size:23vw!important}.rr .rr-id p{font-size:17px;margin-top:12px}.rr-id-f{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}.rr-id-f span{font-size:14px}.rr-id-f b{font-size:27px}.rr-id small{font-size:13px;margin-top:16px}.rr-id-b{padding:18px var(--g) 0}}
+.rr-bar{transition:transform .25s}.rr-bar.rr-off-bar{transform:translateY(110%)}
 </style><div class="rr rr-main rr-sell">
 <section class="rr-hero rr-still"><picture><source media="(max-width:760px)" srcset="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/sell-hero-m.jpg"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/sell-hero.jpg" alt="The backyard and pool at 1242 Rembrandt Circle" fetchpriority="high"></picture>
 <div class="rr-hero-in"><h1>Sell your home<br>for more.</h1><p>I get it ready, price it right and make sure buyers can't scroll past it.</p><div class="rr-btns"><a class="rr-btn" href="/home-valuation">What's my home worth?</a><a class="rr-btn rr-ghost" href="sms:+15089542159?&amp;body=Hi%20Ryan%2C%20I%27m%20thinking%20about%20selling.%20The%20address%20is%20">Text me the address</a></div></div><div class="rr-cap"><b>1242 Rembrandt</b><span>Sold for $4,400,000, $150,000 over asking</span></div></section>

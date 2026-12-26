@@ -90,6 +90,7 @@ section:is(#rrx,section)>div.newsletter-signup.newsletter-signup{padding-bottom:
 .custom-form.redesign:not(#_) .custom-form__form-row{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important;margin:0!important;}
 .custom-form.redesign:not(#_) .custom-form__form-row .form-col{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important;}
 .custom-form.redesign:not(#_) .custom-form__form-row .form-col:has(textarea){grid-column:1/-1!important;}
+.custom-form.redesign:not(#_) .custom-form__form-row .form-col:nth-child(even):has(+ .form-col textarea){grid-column:1/-1!important;}
 .custom-form.redesign:not(#_) .lp-input-group,.custom-form.redesign:not(#_) .custom-form__group{margin:0!important;padding:0!important;}
 .custom-form.redesign:not(#_) .lp-label{position:static!important;transform:none!important;display:block!important;margin:0 0 6px!important;font:500 14px/1.4 Roboto,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:#231f20!important;}
 .custom-form.redesign:not(#_) .lp-input{width:100%!important;height:54px!important;margin:0!important;padding:0 16px!important;background:#fff!important;border:1px solid #fff!important;border-radius:0!important;color:#231f20!important;font:400 16px/1.4 Roboto,sans-serif!important;letter-spacing:0!important;text-transform:none!important;}

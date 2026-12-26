@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:01+00:00",
+ "updated": "2026-12-26T22:03+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -222,10 +222,10 @@
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20401%20Hollis%20Rd."
   },
   {
-   "a": "The Cedar Four",
+   "a": "Cedar Lane",
    "builder": "KEEN",
-   "where": "Cedar Lane",
-   "specs": "Four new homes",
+   "where": "Charlotte",
+   "specs": "Four home sites",
    "price": "Mid $2Ms",
    "num": 2500000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/cedar-sites.jpg",
@@ -234,13 +234,13 @@
    "sites": 4,
    "unit": "Home site",
    "blurb": "Four new homes planned on Cedar Lane.",
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20The%20Cedar%20Four."
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Cedar%20Lane."
   },
   {
-   "a": "The Melbourne Six",
+   "a": "Melbourne and Marsh",
    "builder": "KEEN",
    "where": "Sedgefield",
-   "specs": "Six unique residences",
+   "specs": "Six residences",
    "price": "Low $2Ms",
    "num": 2200000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/sedgefield-skyline.jpg",
@@ -249,7 +249,7 @@
    "sites": 6,
    "unit": "Residence",
    "blurb": "Six residences planned in Sedgefield, with rooftop city views.",
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20The%20Melbourne%20Six."
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Melbourne%20and%20Marsh."
   },
   {
    "a": "4805 Murrayhill Rd",

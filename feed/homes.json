@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:25+00:00",
+ "updated": "2026-12-26T21:38+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -144,9 +144,9 @@
    "specs": "New construction",
    "price": "Around $7M",
    "num": 7000000,
-   "img": "",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/lot-radcliffe.jpg",
    "rendering": false,
-   "tag": "",
+   "tag": "The lot",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%202001%20Radcliffe%20Ave."
   },
   {
@@ -222,16 +222,16 @@
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20401%20Hollis%20Rd."
   },
   {
-   "a": "Cedar Ln Homes",
+   "a": "The Cedar Four",
    "builder": "KEEN",
-   "where": "Charlotte 28226",
+   "where": "1300 and 1308 Cedar Ln",
    "specs": "Four new homes",
    "price": "$2.3M to $2.6M",
    "num": 2300000,
-   "img": "",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/lot-cedar.jpg",
    "rendering": false,
-   "tag": "",
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Cedar%20Ln%20Homes."
+   "tag": "The lots",
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20The%20Cedar%20Four."
   },
   {
    "a": "4805 Murrayhill Rd",
@@ -246,16 +246,16 @@
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%204805%20Murrayhill%20Rd."
   },
   {
-   "a": "Marsh & Melbourne",
+   "a": "The Melbourne Six",
    "builder": "KEEN",
-   "where": "Sedgefield",
-   "specs": "Six homes in three duets",
-   "price": "Pricing soon",
+   "where": "Marsh Rd and Melbourne Ct, Sedgefield",
+   "specs": "Six unique residences",
+   "price": "Coming soon",
    "num": 0,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/sedgefield-skyline.jpg",
    "rendering": false,
    "tag": "The view over Sedgefield",
-   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Marsh%20%26%20Melbourne."
+   "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20The%20Melbourne%20Six."
   }
  ],
  "sold": []

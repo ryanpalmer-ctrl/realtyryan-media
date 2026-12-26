@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:38+00:00",
+ "updated": "2026-12-26T21:46+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -224,7 +224,7 @@
   {
    "a": "The Cedar Four",
    "builder": "KEEN",
-   "where": "1300 and 1308 Cedar Ln",
+   "where": "Cedar Lane",
    "specs": "Four new homes",
    "price": "$2.3M to $2.6M",
    "num": 2300000,
@@ -248,7 +248,7 @@
   {
    "a": "The Melbourne Six",
    "builder": "KEEN",
-   "where": "Marsh Rd and Melbourne Ct, Sedgefield",
+   "where": "Sedgefield",
    "specs": "Six unique residences",
    "price": "Coming soon",
    "num": 0,

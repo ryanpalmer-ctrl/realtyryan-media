@@ -65,7 +65,7 @@
 .rr-film span,.rr-kit figcaption span{display:block;margin-top:6px}
 .rr-kit{display:grid;grid-template-columns:7fr 5fr;gap:clamp(36px,4vw,64px) clamp(16px,2vw,32px);margin-top:clamp(36px,4vw,64px)}
 .rr-kit figure{margin:0;display:flex;flex-direction:column}
-.rr-kit figcaption{margin-top:18px}
+.rr-kit figcaption{margin-top:18px;text-align:left!important;font-style:normal!important;font-size:17px!important;line-height:1.5!important;color:inherit!important}.rr-kit figcaption span{font-style:normal!important}
 .rr-kit figcaption a{border-bottom:2px solid var(--red)}
 .rr-books{flex:1;display:flex;align-items:center;justify-content:center;background:var(--bark);padding:clamp(24px,4vw,64px) 4%;gap:3%}
 .rr-books img{width:31%;height:auto;box-shadow:0 22px 44px rgba(0,0,0,.45)}
@@ -79,8 +79,8 @@
 .rr-sold h2{margin-bottom:28px!important}
 .rr-sold-list>a:not(.rr-more){width:45%;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:9px 0;transition:color .15s}
 .rr-sold-list>a.on:not(.rr-more){color:var(--red)}
-.rr-sold-list>a>b{font:400 clamp(32px,3.7vw,62px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
-.rr-sold-list>a>span{font-size:19px;white-space:nowrap}
+.rr-sold-list>a>b{font:400 clamp(30px,3.2vw,54px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.rr-sold-list>a>span{font-size:19px;white-space:nowrap}.rr-s u{text-decoration:none}.rr-s i{font-style:normal;font-weight:500;color:var(--red);margin-right:14px;font-size:16px}
 .rr-sold-list>a>img{position:absolute;top:0;right:0;width:50%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
 .rr-sold-list>a.on>img{opacity:1}.rr-sold-list em{display:none;position:absolute;right:50%;transform:translateX(100%);bottom:0;padding:7px 12px;background:#fff;font-style:normal;font-weight:500;font-size:14px;color:var(--ink)}.rr-sold-list>a.on em{display:block}
 .rr a.rr-more{margin-top:32px}
@@ -96,8 +96,26 @@
 .rr-red{background:var(--red);color:#fff;padding:clamp(56px,7vw,112px) var(--g)}
 .rr-red h2{font-size:clamp(72px,11vw,190px)!important}
 .rr a.rr-num{display:inline-block;font:400 clamp(58px,11vw,190px)/.95 "Barlow Condensed",sans-serif;margin-bottom:32px}
+.rr-hero-in p{font-size:clamp(18px,1.7vw,26px);line-height:1.35;max-width:26em;margin:0 0 clamp(20px,2.2vw,32px);color:#fff}
+.rr-hero h1{margin-bottom:clamp(14px,1.6vw,24px)!important}
+.rr-cap{position:absolute;z-index:2;right:var(--g);bottom:clamp(28px,5vw,64px);text-align:right;color:#fff;font-size:17px;line-height:1.35}
+.rr-cap b{display:block;font:400 clamp(26px,2.2vw,36px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:4px}
+.rr-ba-cap h2{max-width:8.5em}
+.rr-proof>h2{max-width:12.5em;margin-bottom:clamp(28px,3.4vw,52px)!important}
+.rr-proof .rr-film b{font-size:clamp(54px,7.4vw,124px)}
+.rr-proof .rr-film span{max-width:34em}
+.rr-two{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,4vw,72px);margin-top:clamp(28px,3.4vw,52px);align-items:center}
+.rr-two figure{margin:0;position:relative;color:#fff}
+.rr-two figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.rr-two figure:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,16,16,.78),rgba(20,16,16,0) 52%)}
+.rr-two figcaption{position:absolute;z-index:2;left:clamp(18px,2vw,32px);right:18px;bottom:clamp(18px,2vw,28px);text-align:left!important;font-style:normal!important;font-size:17px!important;line-height:1.45!important;color:#fff!important}
+.rr-two figcaption b{display:block;font:400 clamp(40px,4.4vw,72px)/.95 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:6px}
+.rr-two p{font-size:clamp(22px,2vw,31px);line-height:1.32;margin:0 0 30px}
+.rr a.rr-btn.rr-solid{background:var(--red);color:#fff;border-color:var(--red)}
+.rr-two small{display:block;margin-top:26px;font-size:14px;opacity:.7}
+.rr-sold h2{width:45%;font-size:clamp(48px,5.4vw,92px)!important}
 @media(max-width:760px){.rr-hero{background-image:var(--p2)}.rr-hero:after{background:linear-gradient(180deg,rgba(20,16,16,.45) 0,rgba(20,16,16,0) 22%,rgba(20,16,16,.12) 38%,rgba(20,16,16,.78) 100%)}.rr{font-size:17px}.rr-grid,.rr-kit,.rr-me{grid-template-columns:1fr}.rr-hero h1{font-size:clamp(66px,20vw,104px)!important}.rr h2{font-size:clamp(56px,17vw,84px)!important}.rr-big .rr-pic img{aspect-ratio:3/2}.rr-row b,.rr-big .rr-row b{font-size:31px}.rr-ba-box{height:88vw;min-height:0}.rr-tag{font-size:14px;bottom:14px}.rr-film{height:120vw}.rr-film>img{object-position:60% 50%}.rr-k3,.rr-k4{order:0}.rr-books{padding:32px 4%}.rr-me>img{min-height:0;max-height:none;aspect-ratio:1}
-.rr-sold-list{min-height:0}.rr-uc-row{grid-template-columns:1fr 1fr}.rr-sub{font-size:15px}.rr-sold-list>a:not(.rr-more),.rr-sold-list>a.on:not(.rr-more){width:100%;flex-wrap:wrap;color:inherit;padding:0 0 26px}.rr-sold-list>a.on em{display:none}.rr a.rr-num{white-space:nowrap}.rr-sold-list>a>img{position:static;width:100%;height:auto;aspect-ratio:3/2;opacity:1}.rr-sold-list>a:nth-of-type(n+5):not(.rr-more){display:none}.rr-btns .rr-btn{flex:1 1 100%;text-align:center}.rr-red h2{font-size:26vw!important}.rr a.rr-num{font-size:18.4vw}}
+.rr-sold-list{min-height:0}.rr-uc-row{grid-template-columns:1fr 1fr}.rr-sub{font-size:15px}.rr-sold-list>a:not(.rr-more),.rr-sold-list>a.on:not(.rr-more){width:100%;flex-wrap:wrap;color:inherit;padding:0 0 26px}.rr-sold-list>a.on em{display:none}.rr a.rr-num{white-space:nowrap}.rr-sold-list>a>img{position:static;width:100%;height:auto;aspect-ratio:3/2;opacity:1}.rr-sold-list>a:nth-of-type(n+7):not(.rr-more){display:none}.rr-btns .rr-btn{flex:1 1 100%;text-align:center}.rr-red h2{font-size:26vw!important}.rr a.rr-num{font-size:18.4vw}}
 .rr-top{position:relative;min-height:min(78vh,860px);min-height:min(78svh,860px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;background:var(--bark);color:#fff;padding:150px var(--g) clamp(28px,4vw,60px)}
 .rr-top>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 .rr-top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,16,.55) 0,rgba(20,16,16,.05) 30%,rgba(20,16,16,.8) 100%)}
@@ -111,6 +129,9 @@
 .rr-bar{display:none}
 @media(max-width:760px){.rr-bar{display:grid;grid-template-columns:1fr 1.3fr;position:fixed;z-index:60;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom);background:var(--red)}.rr-bar a{padding:18px 8px;text-align:center;font-weight:500;font-size:17px;line-height:1.1;color:#fff}.rr .rr-bar a+a{background:#fff;color:var(--ink);border-top:1px solid #ddd}.rr a.rr-ask{display:block;text-align:center}.rr-top nav a{font-size:15px;padding:12px}}
 @media(prefers-reduced-motion:reduce){.rr *{transition:none!important}}
+@media(max-width:760px){.rr-hero h1{font-size:clamp(60px,18.6vw,96px)!important}.rr-hero-in{bottom:84px}.rr-hero-in p{font-size:17px;margin-bottom:18px}.rr-cap{left:var(--g);right:84px;bottom:24px;text-align:left;font-size:15px;display:flex;align-items:baseline;gap:10px;white-space:nowrap}.rr-cap b{font-size:23px;margin:0}.rr-sold-list>a.on.rr-s b,.rr-sold-list>a.rr-s b{font-size:34px}.rr-s i{margin-right:8px;font-size:15px}.rr-sold-list>a>img{margin-bottom:12px}}
+
+@media(max-width:760px){.rr-two{grid-template-columns:1fr}.rr-proof>h2{font-size:clamp(48px,14vw,66px)!important}.rr-two figure img{aspect-ratio:4/5}.rr-proof .rr-film b{font-size:15.5vw}.rr-proof .rr-film{height:135vw}.rr-proof .rr-film button{top:36%;width:88px;height:88px;margin:-44px}.rr-sold h2{width:auto;font-size:clamp(54px,16vw,80px)!important}}
 </style>
-<div class="rr rr-hero" style="--p1:url(https://ryanpalmer-ctrl.github.io/realtyryan-media/img/hero-poster.jpg);--p2:url(https://ryanpalmer-ctrl.github.io/realtyryan-media/img/hero-poster-m.jpg)"><video autoplay muted loop playsinline preload="auto"><source media="(max-width:760px)" src="https://res.cloudinary.com/luxuryp/videos/hf8fuvkwvmguq7sfimir/hero-v5-phone.mp4" type="video/mp4"><source media="(min-width:1500px)" src="https://res.cloudinary.com/luxuryp/videos/s4vxoqr1peutstnnljcs/hero-v5-4k.mp4" type="video/mp4;codecs=hvc1"><source src="https://res.cloudinary.com/luxuryp/videos/jwfz74w7rohvhjcgfuzk/hero-v5-hd.mp4" type="video/mp4"></video>
-<div class="rr-hero-in"><h1>I sell homes before they're built.</h1><div class="rr-btns"><a class="rr-btn" href="/homes#upcoming">See upcoming homes</a><a class="rr-btn rr-ghost" href="/home-valuation">What's my home worth?</a></div></div></div>
+<div class="rr rr-hero" style="--p1:url(https://ryanpalmer-ctrl.github.io/realtyryan-media/img/hero-poster.jpg);--p2:url(https://ryanpalmer-ctrl.github.io/realtyryan-media/img/hero-poster-m.jpg)"><video autoplay muted loop playsinline preload="auto"><source media="(max-width:760px)" src="https://res.cloudinary.com/luxuryp/videos/z61426hdp3c5jpulromz/hero-v8-phone.mp4" type="video/mp4"><source media="(min-width:1500px)" src="https://res.cloudinary.com/luxuryp/videos/cf34qyk9b2rsfiowca4d/hero-v7-4k.mp4" type="video/mp4;codecs=hvc1"><source src="https://res.cloudinary.com/luxuryp/videos/udj7y2xdmm8bwkmeaqeu/hero-v7-hd.mp4" type="video/mp4"></video>
+<div class="rr-hero-in"><h1>This is how<br>I sell a home.</h1><p>I'm Ryan Palmer, Founding Partner, Luxury Division at The Agency Charlotte.</p><div class="rr-btns"><a class="rr-btn" href="/home-valuation">What's my home worth?</a><a class="rr-btn rr-ghost" href="/homes">See my homes</a></div></div><div class="rr-cap"><b>1242 Rembrandt</b><span>Sold for $4,400,000</span></div></div>

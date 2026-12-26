@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:36+00:00",
+ "updated": "2026-12-26T22:39+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -225,14 +225,14 @@
    "a": "Cedar Lane",
    "builder": "KEEN",
    "where": "Mammoth Oaks",
-   "specs": "Four home sites",
+   "specs": "Four homesites",
    "price": "Mid $2Ms",
    "num": 2500000,
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/cedar-plan.jpg",
    "rendering": false,
    "tag": "Concept plan",
    "sites": 4,
-   "unit": "Home site",
+   "unit": "Homesite",
    "blurb": "Four new homes planned for Mammoth Oaks, near SouthPark. Pending city approval.",
    "href": "sms:+15089542159?&body=Hi%20Ryan%2C%20I%20would%20like%20details%20on%20Cedar%20Lane."
   },

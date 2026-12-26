@@ -1,4 +1,114 @@
-<div class="rr rr-main">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Roboto:wght@400;500&display=swap" rel="stylesheet"><style>.rr{--red:#ED2127;--ink:#231F20;--bark:#231F20;--sand:#F5F1E9;--g:clamp(20px,4vw,64px);font-family:Roboto,Arial,sans-serif;font-size:17px;line-height:1.5;color:var(--ink);background:#fff;text-align:left;letter-spacing:0}
+.rr *{box-sizing:border-box}
+.rr h1,.rr h2,.rr h3{font-family:"Barlow Condensed",Roboto,sans-serif!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:.012em!important;line-height:.88!important;margin:0!important;color:inherit!important;text-align:left}
+.rr h2{font-size:clamp(56px,8.2vw,136px)!important}
+.rr a{color:inherit;text-decoration:none}
+.rr img{display:block;max-width:none}
+.rr p{margin:0;font-size:inherit;line-height:inherit;color:inherit}
+.rr-btns{display:flex;flex-wrap:wrap;gap:12px}
+.rr a.rr-btn{display:inline-block;padding:18px 28px;background:#fff;color:var(--ink);font-weight:500;font-size:17px;line-height:1.1;border:2px solid #fff;transition:background .15s,color .15s,border-color .15s}
+.rr a.rr-btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.rr a.rr-ghost{background:transparent;color:#fff}
+.rr a:focus-visible,.rr button:focus-visible,.rr-rail:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.rr-hero{position:relative;height:100vh;height:100svh;min-height:560px;background:var(--bark);color:#fff;overflow:hidden}
+.rr-hero video{position:absolute!important;inset:0!important;z-index:0!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;transform:none!important;opacity:1!important;object-fit:cover!important}
+.rr-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,16,.5) 0,rgba(20,16,16,0) 20%,rgba(20,16,16,0) 42%,rgba(20,16,16,.72) 100%);pointer-events:none}
+.rr-hero-in{position:absolute;z-index:2;left:var(--g);right:var(--g);bottom:clamp(28px,5vw,64px)}
+.rr-hero h1{font-size:clamp(68px,11.4vw,208px)!important;line-height:.82!important;max-width:9.5em;margin-bottom:clamp(20px,2.6vw,36px)!important;color:#fff!important}
+.rr-ba{background:var(--sand)}
+.rr-ba-box{position:relative;height:min(92vh,64vw);min-height:420px;overflow:hidden;touch-action:pan-y}
+.rr-ba-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.rr-ba-top{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.rr-line{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.rr-line:after{content:"\2039\00a0\00a0\203A";position:absolute;top:50%;left:50%;width:68px;height:68px;margin:-34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:30px;line-height:1;padding-bottom:5px}
+.rr-ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.rr-tag{position:absolute;bottom:20px;padding:8px 14px;background:#fff;color:var(--ink);font-weight:500;font-size:15px;line-height:1.1;pointer-events:none}
+.rr-l{left:var(--g)}.rr-r{right:var(--g)}
+.rr-ba-cap{display:flex;align-items:flex-end;justify-content:space-between;gap:24px 64px;flex-wrap:wrap;padding:clamp(28px,4vw,56px) var(--g) clamp(48px,6vw,88px)}
+.rr-ba-cap p{max-width:27em;font-size:clamp(18px,1.6vw,23px)}
+.rr-sec{padding:clamp(64px,8vw,128px) var(--g)}
+.rr-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 40px;flex-wrap:wrap;margin-bottom:clamp(24px,3.4vw,52px)}
+.rr-head>a,.rr a.rr-txt,.rr a.rr-more{font-weight:500;font-size:18px;border-bottom:2px solid var(--red);padding-bottom:3px}
+.rr-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,4vw,64px) clamp(16px,2vw,32px)}
+.rr-big{grid-column:1/-1}
+.rr-card,.rr-up{display:block}
+.rr-pic{position:relative;display:block;overflow:hidden;background:var(--sand)}
+.rr-pic img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.rr-big .rr-pic img{aspect-ratio:21/10}
+.rr-card:hover img,.rr-up:hover img{transform:scale(1.025)}
+.rr-pic em{position:absolute;left:0;bottom:0;padding:7px 12px;background:#fff;color:var(--ink);font-style:normal;font-weight:500;font-size:14px;line-height:1.1}
+.rr-row{display:flex;justify-content:space-between;gap:4px 24px;flex-wrap:wrap}
+.rr-row b{font:400 clamp(30px,2.7vw,44px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-top:16px}
+.rr-big .rr-row b{font-size:clamp(34px,4.2vw,68px)}
+.rr-row b.rr-price{text-transform:none}
+.rr-sub{margin-top:6px;font-size:17px;opacity:.82}
+.rr-status{font-style:normal;font-weight:500}
+.rr-uc{margin-top:clamp(56px,6vw,96px)}
+.rr h3{font-size:clamp(34px,3.4vw,54px)!important;margin-bottom:22px!important}
+.rr-uc-row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(32px,3vw,48px) clamp(14px,1.6vw,26px)}
+.rr-ucc{display:block}.rr-ucc .rr-n{display:block;margin-top:13px;font:400 clamp(25px,2vw,32px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase}.rr-ucc:hover img{transform:scale(1.025)}
+.rr-dark{background:var(--bark);color:#fff;padding-right:0}
+.rr-dark .rr-head{padding-right:var(--g)}
+.rr-rail{display:flex;gap:clamp(14px,1.6vw,28px);overflow-x:auto;scroll-snap-type:x proximity;padding:0 var(--g) 20px 0;scrollbar-color:var(--red) rgba(255,255,255,.18)}
+.rr-up{flex:0 0 min(82vw,720px);scroll-snap-align:start}
+.rr-up .rr-pic{background:#393435}
+.rr-up .rr-pic img{aspect-ratio:16/10}
+.rr-film{position:relative;height:min(86vh,54vw);min-height:320px;overflow:hidden;cursor:pointer;color:#fff;background:var(--bark)}
+.rr-film>img{width:100%;height:100%;object-fit:cover}
+.rr-film:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,16,16,.7),rgba(20,16,16,0) 45%);pointer-events:none}
+.rr-film button{position:absolute;z-index:2;top:50%;left:50%;width:112px;height:112px;margin:-56px;border:0;border-radius:50%;background:var(--red);cursor:pointer;display:grid;place-items:center;transition:transform .2s}
+.rr-film:hover button{transform:scale(1.07)}
+.rr-film svg{width:42px;height:42px;fill:#fff;margin-left:6px}
+.rr-film div{position:absolute;z-index:2;left:clamp(18px,2.6vw,40px);right:18px;bottom:clamp(18px,2.4vw,36px)}
+.rr-film iframe{position:absolute;z-index:4;inset:0;width:100%;height:100%;border:0;background:#000}
+.rr-film b,.rr-kit figcaption b{display:block;font:400 clamp(34px,3.4vw,56px)/.95 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.rr-film span,.rr-kit figcaption span{display:block;margin-top:6px}
+.rr-kit{display:grid;grid-template-columns:7fr 5fr;gap:clamp(36px,4vw,64px) clamp(16px,2vw,32px);margin-top:clamp(36px,4vw,64px)}
+.rr-kit figure{margin:0;display:flex;flex-direction:column}
+.rr-kit figcaption{margin-top:18px}
+.rr-kit figcaption a{border-bottom:2px solid var(--red)}
+.rr-books{flex:1;display:flex;align-items:center;justify-content:center;background:var(--bark);padding:clamp(24px,4vw,64px) 4%;gap:3%}
+.rr-books img{width:31%;height:auto;box-shadow:0 22px 44px rgba(0,0,0,.45)}
+.rr-screen{flex:1;background:var(--sand);display:grid;place-items:center;padding:clamp(24px,3.4vw,56px) 7%}
+.rr-screen img{width:100%;height:auto;box-shadow:0 18px 40px rgba(35,31,32,.28)}
+.rr-screen.rr-zs{background:#f8f1e9}.rr-zs img{box-shadow:none}
+.rr-k4>img{width:100%;flex:1;min-height:0;aspect-ratio:4/3;object-fit:cover;object-position:50% 62%}
+.rr-k3{order:4}.rr-k4{order:3}
+.rr-sold{position:relative;background:var(--sand)}
+.rr-sold-list{min-height:min(100vh,900px);padding:clamp(56px,6vw,96px) var(--g);display:flex;flex-direction:column;align-items:flex-start}
+.rr-sold h2{margin-bottom:28px!important}
+.rr-sold-list>a:not(.rr-more){width:45%;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:9px 0;transition:color .15s}
+.rr-sold-list>a.on:not(.rr-more){color:var(--red)}
+.rr-sold-list>a>b{font:400 clamp(32px,3.7vw,62px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.rr-sold-list>a>span{font-size:19px;white-space:nowrap}
+.rr-sold-list>a>img{position:absolute;top:0;right:0;width:50%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
+.rr-sold-list>a.on>img{opacity:1}.rr-sold-list em{display:none;position:absolute;right:50%;transform:translateX(100%);bottom:0;padding:7px 12px;background:#fff;font-style:normal;font-weight:500;font-size:14px;color:var(--ink)}.rr-sold-list>a.on em{display:block}
+.rr a.rr-more{margin-top:32px}
+.rr-me{display:grid;grid-template-columns:1fr 1fr;background:#fff}
+.rr-me>img{width:100%;height:100%;min-height:560px;max-height:980px;object-fit:cover;object-position:50% 20%}
+.rr-me>div{padding:clamp(40px,6vw,104px) var(--g);align-self:center}
+.rr-me p{margin:22px 0 24px;font-size:clamp(19px,1.7vw,25px);max-width:24em}
+.rr blockquote{margin:44px 0 0;padding:0;border:0;font:400 clamp(23px,2vw,32px)/1.28 Roboto,sans-serif;max-width:19em;color:inherit}
+.rr cite{display:block;margin-top:10px;font:400 16px/1.3 Roboto,sans-serif;font-style:normal;opacity:.75}
+.rr blockquote+.rr-txt{display:inline-block;margin-top:36px}
+.rr-logos{display:flex;flex-wrap:wrap;align-items:center;gap:36px clamp(36px,5vw,84px)}
+.rr-logos img{height:clamp(40px,4.4vw,66px);width:auto;max-width:210px;object-fit:contain;filter:brightness(0)}
+.rr-red{background:var(--red);color:#fff;padding:clamp(56px,7vw,112px) var(--g)}
+.rr-red h2{font-size:clamp(72px,11vw,190px)!important}
+.rr a.rr-num{display:inline-block;font:400 clamp(58px,11vw,190px)/.95 "Barlow Condensed",sans-serif;margin-bottom:32px}
+@media(max-width:760px){.rr-hero:after{background:linear-gradient(180deg,rgba(20,16,16,.45) 0,rgba(20,16,16,0) 22%,rgba(20,16,16,.12) 38%,rgba(20,16,16,.78) 100%)}.rr{font-size:17px}.rr-grid,.rr-kit,.rr-me{grid-template-columns:1fr}.rr-hero h1{font-size:clamp(66px,20vw,104px)!important}.rr h2{font-size:clamp(56px,17vw,84px)!important}.rr-big .rr-pic img{aspect-ratio:3/2}.rr-row b,.rr-big .rr-row b{font-size:31px}.rr-ba-box{height:88vw;min-height:0}.rr-tag{font-size:14px;bottom:14px}.rr-film{height:120vw}.rr-film>img{object-position:60% 50%}.rr-k3,.rr-k4{order:0}.rr-books{padding:32px 4%}.rr-me>img{min-height:0;max-height:none;aspect-ratio:1}
+.rr-sold-list{min-height:0}.rr-uc-row{grid-template-columns:1fr 1fr}.rr-sub{font-size:15px}.rr-sold-list>a:not(.rr-more),.rr-sold-list>a.on:not(.rr-more){width:100%;flex-wrap:wrap;color:inherit;padding:0 0 26px}.rr-sold-list>a.on em{display:none}.rr a.rr-num{white-space:nowrap}.rr-sold-list>a>img{position:static;width:100%;height:auto;aspect-ratio:3/2;opacity:1}.rr-sold-list>a:nth-of-type(n+5):not(.rr-more){display:none}.rr-btns .rr-btn{flex:1 1 100%;text-align:center}.rr-red h2{font-size:26vw!important}.rr a.rr-num{font-size:18.4vw}}
+.rr-top{background:var(--sand);padding:clamp(40px,6vw,96px) var(--g) clamp(32px,4vw,60px)}
+.rr-top h1{font-size:clamp(66px,12.6vw,230px)!important;line-height:.84!important}
+.rr-top p{margin:18px 0 24px;font-size:clamp(18px,1.6vw,23px);max-width:29em}
+.rr-top nav{display:flex;flex-wrap:wrap;gap:10px}.rr-top nav a{padding:13px 18px;border:1px solid var(--ink);font-weight:500;font-size:16px;line-height:1.1}.rr-top nav a:hover{background:var(--ink);color:#fff}
+.rr-homes .rr-sec>h2{margin-bottom:clamp(22px,3vw,48px)!important}.rr-homes .rr-sec{padding:clamp(48px,6vw,104px) var(--g);scroll-margin-top:60px}.rr-homes [id]{scroll-margin-top:90px}
+.rr a.rr-ask{display:inline-block;margin-top:14px;padding:14px 20px;background:var(--red);color:#fff;font-weight:500;font-size:16px;line-height:1.1}.rr a.rr-ask:hover{background:#fff;color:var(--ink)}
+.rr-homes .rr-dark .rr-pic{background:#393435}.rr-also{background:var(--sand);color:var(--ink);padding:clamp(28px,3.4vw,56px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.rr-also p{margin:0 0 18px}.rr-also p b{display:block;font:400 clamp(30px,2.7vw,44px)/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase}.rr .rr-also a.rr-ask:hover{background:var(--ink);color:#fff}
+.rr-bar{display:none}
+@media(max-width:760px){.rr-bar{display:grid;grid-template-columns:1fr 1.3fr;position:fixed;z-index:60;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom);background:var(--red)}.rr-bar a{padding:18px 8px;text-align:center;font-weight:500;font-size:17px;line-height:1.1;color:#fff}.rr .rr-bar a+a{background:#fff;color:var(--ink);border-top:1px solid #ddd}.rr a.rr-ask{display:block;text-align:center}}
+@media(prefers-reduced-motion:reduce){.rr *{transition:none!important}}
+</style><div class="rr rr-main">
 <section class="rr-ba"><div class="rr-ba-box" style="--p:50%"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/auburn-finished.jpg" alt="3321 Auburn Avenue, finished"><img class="rr-ba-top" src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/auburn-rendering.jpg" alt="3321 Auburn Avenue, rendering"><span class="rr-tag rr-l">Rendering</span><span class="rr-tag rr-r">Finished</span><span class="rr-line"></span><input type="range" min="0" max="100" value="50" step="0.1" aria-label="Drag between the rendering and the finished house"></div>
 <div class="rr-ba-cap"><h2>Drag it.</h2><p>This is 3321 Auburn Avenue, on paper and in real life. I sell a lot of homes while they still look like the left side.</p></div></section>
 <section class="rr-sec" data-hub="On-Market Listings"><div class="rr-head"><h2>For sale now</h2><a href="/homes">All my homes</a></div><div class="rr-grid"><a class="rr-card rr-big" data-a="3321 Auburn Avenue" href="/properties/3321-auburn-avenue-charlotte-nc-us-28209-car4439530"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/auburn-kitchen.jpg" alt="3321 Auburn Avenue, Sedgefield, Charlotte" loading="lazy"></span><span class="rr-row"><b>3321 Auburn Avenue</b><b class="rr-price">$2,750,000</b></span><span class="rr-row rr-sub"><span class="rr-where">Sedgefield, Charlotte</span><span><i class="rr-status">For Sale</i> · 5 bed · 7 bath · 4,523 sq ft</span></span></a><a class="rr-card" data-a="4420 Castleton Road" href="/properties/4420-castleton-road-charlotte-nc-us-28211-car4433009"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/castleton-4420.jpg" alt="4420 Castleton Road, Cotswold, Charlotte" loading="lazy"><em>Rendering</em></span><span class="rr-row"><b>4420 Castleton Road</b><b class="rr-price">$1,695,500</b></span><span class="rr-row rr-sub"><span class="rr-where">Cotswold, Charlotte</span><span><i class="rr-status">For Sale</i> · 4 bed · 5 bath · 3,674 sq ft</span></span></a><a class="rr-card" data-a="4424 Castleton Road" href="/properties/4424-castleton-road-charlotte-nc-us-28211-car4433005"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/castleton-4424.jpg" alt="4424 Castleton Road, Cotswold, Charlotte" loading="lazy"><em>Rendering</em></span><span class="rr-row"><b>4424 Castleton Road</b><b class="rr-price">$1,695,500</b></span><span class="rr-row rr-sub"><span class="rr-where">Cotswold, Charlotte</span><span><i class="rr-status">For Sale</i> · 4 bed · 6 bath · 3,741 sq ft</span></span></a><a class="rr-card" data-a="21600 Rio Oro Drive" href="/properties/21600-rio-oro-drive-cornelius-nc-us-28031-car4450455"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/rio-oro.jpg" alt="21600 Rio Oro Drive, Bahia Bay, Cornelius" loading="lazy"></span><span class="rr-row"><b>21600 Rio Oro Drive</b><b class="rr-price">$1,300,000</b></span><span class="rr-row rr-sub"><span class="rr-where">Bahia Bay, Cornelius</span><span><i class="rr-status">Coming Soon</i> · Land</span></span></a><a class="rr-card" data-a="6671 Fox Ridge Circle" href="/properties/6671-fox-ridge-circle-davidson-nc-us-28036-car4441732"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/fox-ridge.jpg" alt="6671 Fox Ridge Circle, Park Creek, Davidson" loading="lazy"></span><span class="rr-row"><b>6671 Fox Ridge Circle</b><b class="rr-price">$850,000</b></span><span class="rr-row rr-sub"><span class="rr-where">Park Creek, Davidson</span><span><i class="rr-status">For Sale</i> · 3 bed · 4 bath · 3,641 sq ft</span></span></a></div>

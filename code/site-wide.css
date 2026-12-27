@@ -183,4 +183,13 @@ section:has([data-variables*="neighborhoodId"]) .lp-vertical-paddings,section:ha
 .rr-hd .rr-hd-m .rr-box:only-child>b.rr-price{grid-row:4;}.rr-hd .rr-hd-m .rr-box:only-child>span:last-child{grid-row:5;}}
 @media(max-width:760px){.rr-hd .rr-hd-m .rr-boxes{grid-template-columns:1fr!important;}}
 .rr-hd .rr-hd-m .rr-boxes+p{margin-top:32px!important;}
+/* privacy page: same dark top and left-aligned title as the other pages */
+section:has(>.custom-intro):has(+section .terms-and-conditions){background:#231f20!important;min-height:0!important;}
+section:has(+section .terms-and-conditions) .custom-intro,section:has(+section .terms-and-conditions) .custom-intro .container{max-width:none!important;width:100%!important;margin:0!important;text-align:left!important;min-height:0!important;}
+section:has(+section .terms-and-conditions) .custom-intro{padding:clamp(150px,15vw,230px) clamp(20px,4vw,64px) clamp(40px,5vw,80px)!important;}
+section:has(+section .terms-and-conditions) .custom-intro .container{padding:0!important;}
+section:has(+section .terms-and-conditions) h1{text-align:left!important;font-size:clamp(56px,9vw,150px)!important;line-height:.88!important;margin:0!important;}
+.terms-and-conditions{max-width:860px!important;margin:0!important;}
+.terms-and-conditions__title{display:none!important;}
+section>.lp-container:has(>.terms-and-conditions){max-width:none!important;margin:0!important;padding-left:clamp(20px,4vw,64px)!important;padding-right:20px!important;}
 /* RR 2027 END */

@@ -1,0 +1,28 @@
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+.lr-wrap{background:#0A090A;min-height:100vh;margin:0;padding:0}
+.lr-wrap iframe{display:block;width:100%;height:100vh;border:0}
+.lr-soon{display:none;box-sizing:border-box;min-height:100vh;padding:150px 24px 90px;color:#fff;flex-direction:column;justify-content:center;max-width:1200px;margin:0 auto}
+.lr-off .lr-soon{display:flex}.lr-off iframe{display:none}
+.lr-soon h1{font:400 clamp(58px,9vw,132px)/.9 "Barlow Condensed",sans-serif!important;letter-spacing:.012em;text-transform:uppercase;color:#fff!important;margin:0 0 26px!important}
+.lr-soon p{font:400 20px/1.5 Roboto,Arial,sans-serif!important;color:#fff!important;margin:0 0 34px!important}
+.lr-soon a{align-self:flex-start;background:#ED2127;color:#fff!important;padding:18px 28px;font:500 17px/1.1 Roboto,Arial,sans-serif;text-decoration:none}
+.lr-soon a:hover{background:#fff;color:#231F20!important}
+</style>
+<div class="lr-wrap" id="lr-wrap"><div class="lr-soon"><h1>The Charlotte Luxury Report</h1><p>The 2026 recap is almost here.</p><a href="/home-valuation">What&rsquo;s my home worth?</a></div><iframe id="lr-frame" title="The Charlotte Luxury Report" allow="clipboard-write"></iframe></div>
+<script>
+(function(){
+  var B='https://ryanpalmer-ctrl.github.io/realtyryan-media/luxury-report/',f=document.getElementById('lr-frame');
+  var want=(new URLSearchParams(location.search).get('issue')||'').match(/^\d{4}-\d{2}$/);
+  function show(slug){f.src=B+slug+'/index.html?vh='+window.innerHeight}
+  window.addEventListener('message',function(e){
+    if(e.origin!=='https://ryanpalmer-ctrl.github.io'||e.source!==f.contentWindow||!e.data)return;
+    if(e.data.lrHeight>300)f.style.height=Math.ceil(e.data.lrHeight)+'px';
+    if(e.data.lrLead&&window.dataLayer)window.dataLayer.push({event:'generate_lead',kind:'luxury-report'});
+  });
+  if(want)show(want[0]);
+  else fetch(B+'current.json?t='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){show(j.slug)}).catch(function(){
+    document.getElementById('lr-wrap').className='lr-wrap lr-off'; /* no issue published yet: show the waiting screen */
+  });
+})();
+</script>

@@ -303,6 +303,23 @@ html body:has(.rr-lite) .newsletter-signup:not(#_):not(#_){background:#f5f1e9!im
 .rr-hd-m .rr-boxes{margin-top:clamp(24px,2.6vw,40px)}
 @media(max-width:1000px){.rr-nb-g{grid-template-columns:1fr 1fr;gap:28px 14px}}@media(max-width:760px){.rr-nb>b{font-size:24px;margin-top:10px}.rr-nb-n{font-size:15px}.rr-nbl .rr-nbn{gap:12px 24px;font-size:18px}}
 /* end neighborhoods */
+/* my homes, calmer: his photo full width, one big home at a time, one quiet line */
+.rr.rr-lite .rr-box,.rr .rr-lite .rr-box,.rr.rr-l2 .rr-box{display:flex;flex-wrap:wrap;align-content:start;gap:0}
+.rr .rr-lite .rr-box>b+span,.rr.rr-lite .rr-box>b+span,.rr.rr-l2 .rr-box>b+span{display:contents!important;font-size:0!important}.rr.rr-lite .rr-box .rr-price,.rr.rr-l2 .rr-box .rr-price{font-family:"Barlow Condensed",sans-serif;font-weight:400;line-height:1;white-space:nowrap}
+.rr-lite .rr-box .rr-pic,.rr-l2 .rr-box .rr-pic{flex:0 0 100%}.rr-lite .rr-box>b,.rr-l2 .rr-box>b{flex:1 1 60%;min-width:0}.rr-lite .rr-box .rr-price,.rr-l2 .rr-box .rr-price{flex:0 1 40%;text-align:right}
+.rr-lite .rr-box .rr-where,.rr-l2 .rr-box .rr-where{flex:0 0 auto;margin-top:8px;color:#6b6462}.rr-lite .rr-box>.rr-specs,.rr-l2 .rr-box>.rr-specs{flex:0 1 auto;margin-top:8px!important}
+.rr-lite .rr-box>.rr-specs:not(:empty):before,.rr-l2 .rr-box>.rr-specs:not(:empty):before{content:"\00a0· "}
+@media(max-width:1024px){.rr.rr-lite .rr-hi{display:block;max-width:none;margin:0;padding:0 0 60px;text-align:left}.rr-hi-p{position:relative;overflow:hidden;height:min(66svh,600px);min-height:420px;background:#231f20}
+.rr-hi .rr-hi-p img{display:block;width:100%;height:100%;max-width:none;margin:0;border-radius:0;aspect-ratio:auto;object-fit:cover;object-position:50% 12%}.rr-hi-p:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,16,.3) 0,rgba(20,16,16,0) 22%,rgba(20,16,16,0) 52%,rgba(20,16,16,.82) 100%)}
+.rr-hi-p>div{position:absolute;z-index:2;left:16px;right:16px;bottom:22px}.rr.rr-lite .rr-hi h1{font-size:clamp(66px,19vw,120px)!important;line-height:.86!important;color:#fff!important;text-align:left!important}.rr.rr-lite .rr-hi p{margin:10px 0 0;font-size:18px;line-height:1.4;color:#fff}
+.rr.rr-lite .rr-hi-b{display:grid;grid-template-columns:1.7fr 1fr;gap:10px;margin:16px 16px 0}.rr.rr-lite .rr-hi-b .rr-btn{padding:18px 8px;text-align:center}}
+@media(max-width:760px){.rr.rr-lite .rr-boxes,.rr.rr-l2 .rr-boxes{display:grid;grid-template-columns:1fr;gap:38px}.rr.rr-lite .rr-box,.rr.rr-l2 .rr-box{grid-column:auto!important}
+.rr.rr-lite .rr-box .rr-pic img,.rr.rr-l2 .rr-box .rr-pic img{aspect-ratio:3/2!important}
+.rr.rr-lite .rr-set,.rr.rr-l2 .rr-set{padding:0 16px 72px}.rr.rr-lite .rr-set h2,.rr.rr-l2 .rr-set h2{font-size:50px!important;line-height:.94!important;margin-bottom:22px!important}
+.rr-lite .rr-box>b,.rr-l2 .rr-box>b,.rr-lite .rr-box .rr-price,.rr-l2 .rr-box .rr-price{font-size:28px;margin-top:14px}.rr-lite .rr-box .rr-where,.rr-l2 .rr-box .rr-where,.rr-lite .rr-box>.rr-specs,.rr-l2 .rr-box>.rr-specs{font-size:15px!important;margin-top:6px!important}
+.rr.rr-lite #upcoming .rr-boxes,.rr.rr-l2 #under-contract .rr-boxes{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px;padding:0 16px;scroll-padding:0 16px}.rr #upcoming .rr-boxes::-webkit-scrollbar,.rr #under-contract .rr-boxes::-webkit-scrollbar{display:none}
+.rr.rr-lite #upcoming .rr-box,.rr.rr-l2 #under-contract .rr-box{flex:0 0 82%;scroll-snap-align:start}.rr.rr-lite #upcoming{padding-top:72px}.rr.rr-lite .rr-coms{padding-top:72px}}
+/* end my homes calmer */
 </style><div class="rr rr-main">
 <section class="rr-sec rr-proof"><h2>The way I present a home is why it sells for more</h2>
 <div class="rr-tier rr-three"><a href="/sellers"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/stallworth-w.jpg" alt="5434 Stallworth Drive"><b>$175,000 over asking</b><span>5434 Stallworth. Under contract the day I listed it, sold for $1,275,000.</span></a><a href="/sellers"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/mayfield-3320.jpg" alt="3320 Mayfield Avenue, rendering"><b>Same-day contract</b><span>3320 Mayfield in Sedgefield. Listed at $3,200,000 and under contract that day.</span></a><a href="/sellers"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/penthouse-steeple.jpg" alt="The view from Penthouse 280"><b>Relisted, under contract</b><span>Penthouse 280. After 107 days with another agent, I listed it at $1,925,000 and found the buyer.</span></a></div>

@@ -167,5 +167,18 @@ section:has([data-variables*="neighborhoodId"]) .lp-vertical-paddings,section:ha
 .rr-hd a.rr-txt{color:#231f20!important;font-weight:500!important;text-decoration:none!important;border-bottom:2px solid #ed2127!important;padding-bottom:3px;}
 .rr-hd .rr-hd-m{display:none!important;}
 .rr-hd .rr-hd-m.rr-on{display:block!important;}
+.rr-hd .rr-hd-in{background:#231f20!important;}
+.rr-hd .rr-hd-in h2,.rr-hd .rr-hd-in p,.rr-hd .rr-hd-in span,.rr-hd .rr-hd-in .rr-hd-g strong{color:#fff!important;}
+.rr-hd .rr-hd-in p.rr-hd-l{margin-top:12px!important;}
 @media(max-width:760px){.rr-hd .rr-hd-g{grid-template-columns:1fr 1fr!important;gap:26px 16px!important;}.rr-hd .rr-hd-t{grid-template-columns:1fr!important;}.rr-hd .rr-hd-g span{font-size:16px!important;}}
+.rr-hd .rr-hd-m .rr-boxes{gap:36px clamp(18px,1.8vw,28px)!important;}
+.rr-hd .rr-hd-m .rr-boxes b{font-size:clamp(28px,2.2vw,38px)!important;}
+@media(min-width:761px){.rr-hd .rr-hd-m .rr-boxes:has(>.rr-box:only-child){grid-template-columns:1fr!important;}
+.rr-hd .rr-hd-m .rr-box:only-child{display:grid!important;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important;column-gap:clamp(28px,4vw,64px)!important;align-content:center;}
+.rr-hd .rr-hd-m .rr-box:only-child .rr-pic{grid-column:1!important;grid-row:1/9!important;}
+.rr-hd .rr-hd-m .rr-box:only-child>:not(.rr-pic){grid-column:2!important;}
+.rr-hd .rr-hd-m .rr-box:only-child>b:first-of-type{grid-row:3;font-size:clamp(40px,4vw,68px)!important;line-height:.95!important;}
+.rr-hd .rr-hd-m .rr-box:only-child>b.rr-price{grid-row:4;}.rr-hd .rr-hd-m .rr-box:only-child>span:last-child{grid-row:5;}}
+@media(max-width:760px){.rr-hd .rr-hd-m .rr-boxes{grid-template-columns:1fr!important;}}
+.rr-hd .rr-hd-m .rr-boxes+p{margin-top:32px!important;}
 /* RR 2027 END */

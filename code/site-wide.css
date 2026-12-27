@@ -71,9 +71,12 @@ nav#global-navbar#global-navbar.scroll{background:#231f20!important;background-c
 @media(max-width:599px) and (max-height:760px){#global-sidemenu.sidemenu .holder{padding:16px 24px 20px!important}#global-sidemenu.sidemenu .title{width:50px!important;height:50px!important}#global-sidemenu.sidemenu .section-options{margin:16px 0!important}#global-sidemenu.sidemenu .option a{font-size:31px!important;padding:7px 0 6px!important}#global-sidemenu.sidemenu .rr-mf a:first-child{padding:14px 20px}}
 @media(min-width:900px) and (max-height:820px){#global-sidemenu.sidemenu .holder{padding-top:26px!important;padding-bottom:28px!important}#global-sidemenu.sidemenu .title{width:56px!important;height:56px!important}#global-sidemenu.sidemenu .section-options{margin:18px 0!important}#global-sidemenu.sidemenu .option a{font-size:clamp(27px,4.9vh,40px)!important;padding:6px 0 5px!important}}
 @media(max-width:599px) and (max-height:760px){#global-sidemenu.sidemenu .section-options{margin:12px 0!important}#global-sidemenu.sidemenu .option a{font-size:29px!important;padding:5px 0 5px!important}}
-/* top bar: one line at every width; small laptops drop Reviews and Contact (both stay in the hamburger) */
+/* top bar: one line at every width. Contact lives in the hamburger and footer; smaller laptops also drop Reviews, then About */
 nav#global-navbar#global-navbar a[href]{white-space:nowrap!important}
-@media(max-width:1260px){nav#global-navbar#global-navbar :is(li,.nav-item,.navigation__item):has(>a[href*="/testimonials"]),nav#global-navbar#global-navbar :is(li,.nav-item,.navigation__item):has(>a[href*="/contact"]),nav#global-navbar#global-navbar a[href*="/testimonials"],nav#global-navbar#global-navbar a[href="/contact"]{display:none!important}}
+nav#global-navbar#global-navbar li:has(>a[href="/contact"]){display:none!important}
+@media(max-width:1300px){nav#global-navbar#global-navbar li:has(>a[href="/testimonials"]){display:none!important}}
+@media(max-width:1190px){nav#global-navbar#global-navbar li:has(>a[href="/about"]){display:none!important}}
+@media(max-width:1120px){nav#global-navbar#global-navbar li>a[href]{letter-spacing:.03em!important}}
 /* Luxury Report: red in the top bar */
 nav#global-navbar#global-navbar a[href*="luxury-report"]{background:#ed2127!important;color:#fff!important;padding:9px 13px!important;opacity:1!important}
 nav#global-navbar#global-navbar a[href*="luxury-report"]:hover{background:#fff!important;color:#231f20!important}

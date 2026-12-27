@@ -8,13 +8,21 @@
 .lr-soon p{font:400 20px/1.5 Roboto,Arial,sans-serif!important;color:#fff!important;margin:0 0 34px!important}
 .lr-soon a{align-self:flex-start;background:#ED2127;color:#fff!important;padding:18px 28px;font:500 17px/1.1 Roboto,Arial,sans-serif;text-decoration:none}
 .lr-soon a:hover{background:#fff;color:#231F20!important}
+.lr-past{display:none;background:#231f20;color:#fff;padding:clamp(56px,7vw,110px) clamp(24px,5vw,72px)}
+.lr-past h2{font:400 clamp(46px,6vw,92px)/.9 "Barlow Condensed",sans-serif!important;text-transform:uppercase;color:#fff!important;margin:0 0 30px!important}
+.lr-past a{display:block;border-top:1px solid rgba(255,255,255,.17);padding:16px 0 14px;font:400 clamp(28px,3vw,42px)/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:#fff!important;text-decoration:none}
+.lr-past a:last-child{border-bottom:1px solid rgba(255,255,255,.17)}.lr-past a:hover{color:#ff3b40!important}
 </style>
 <div class="lr-wrap" id="lr-wrap"><div class="lr-soon"><h1>The Charlotte Luxury Report</h1><p>The 2026 recap is almost here.</p><a href="/home-valuation">What&rsquo;s my home worth?</a></div><iframe id="lr-frame" title="The Charlotte Luxury Report" allow="clipboard-write"></iframe></div>
+<div class="lr-past" id="lr-past"><h2>Past reports</h2></div>
 <script>
 (function(){
   var B='https://ryanpalmer-ctrl.github.io/realtyryan-media/luxury-report/',f=document.getElementById('lr-frame');
   var want=(new URLSearchParams(location.search).get('issue')||'').match(/^\d{4}-\d{2}$/);
-  function show(slug){f.src=B+slug+'/index.html?vh='+window.innerHeight}
+  function show(slug){f.src=B+slug+'/index.html?vh='+window.innerHeight;
+    /* every other issue, newest first */
+    fetch(B+'issues.json?t='+Date.now()).then(function(r){return r.ok?r.json():[]}).then(function(L){var p=document.getElementById('lr-past');
+      L.forEach(function(i){if(i.slug===slug||!/^\d{4}-\d{2}$/.test(i.slug))return;var a=document.createElement('a');a.href='/luxury-report?issue='+i.slug;a.textContent=i.title;p.appendChild(a);p.style.display='block'})}).catch(function(){})}
   window.addEventListener('message',function(e){
     if(e.origin!=='https://ryanpalmer-ctrl.github.io'||e.source!==f.contentWindow||!e.data)return;
     if(e.data.lrHeight>300)f.style.height=Math.ceil(e.data.lrHeight)+'px';

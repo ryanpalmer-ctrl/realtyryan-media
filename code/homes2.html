@@ -46,7 +46,6 @@
 .rr-hero h1{margin-bottom:clamp(14px,1.6vw,24px)!important}
 .rr-cap{position:absolute;z-index:2;right:var(--g);bottom:clamp(28px,5vw,64px);text-align:right;color:#fff;font-size:17px;line-height:1.35}
 .rr-cap b{display:block;font:400 clamp(26px,2.2vw,36px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin-bottom:4px}
-.rr a.rr-btn.rr-solid{background:var(--red);color:#fff;border-color:var(--red)}
 @media(min-width:761px){.rr-sold-list>a>img{top:50%;right:var(--g);width:46vw;height:auto;aspect-ratio:3/2;transform:translateY(-50%)}
 .rr-sold-list>a>em{right:calc(var(--g) + 46vw);top:calc(50% + 15.33vw);bottom:auto;transform:translate(100%,-100%)}
 }
@@ -277,8 +276,54 @@ html body:has(.rr-lite) .newsletter-signup:not(#_):not(#_){background:#f5f1e9!im
 .rr-hi p,.rr-top2 p{text-wrap:balance}
 @media(max-width:760px){html body section .image-page-introduction-container .text-container.text-container h1.title{font-size:clamp(50px,16vw,92px)!important}
 }
+.rr-q4,.rr-find,.rr-yours,.rr-offers{display:none}
+@media(max-width:1024px){html body:has(.rr-lite) .newsletter-signup:not(#_):not(#_):not(#_){display:none!important}
+.rr.rr-lite .rr-hi{padding-bottom:56px}
+.rr-lite .rr-hi-p{height:44svh;min-height:290px;max-height:460px}
+.rr-hi .rr-hi-p img{object-position:50% 9%}
+.rr-lite .rr-q4{display:block;padding:24px 16px 0}
+.rr.rr-lite .rr-q4 h2,.rr.rr-lite .rr-find h2,.rr.rr-l2 .rr-yours h2{font:400 38px/1 "Barlow Condensed",sans-serif!important;text-transform:uppercase;letter-spacing:0!important;margin:0 0 16px!important;text-align:left!important}
+.rr-q4>div,.rr-find>div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rr .rr-q4 a,.rr .rr-find a{display:grid;place-items:center;min-height:60px;padding:8px;border:1px solid var(--ink);color:var(--ink);background:#fff;font-size:18px;font-weight:500;line-height:1.2;text-align:center}
+.rr .rr-q4 a:nth-child(1),.rr .rr-q4 a:nth-child(2){background:var(--red);border-color:var(--red);color:#fff}
+.rr .rr-q4 a:active,.rr .rr-find a:active{background:var(--ink);border-color:var(--ink);color:#fff}
+.rr-lite .rr-find{display:block;background:var(--sand);padding:52px 16px 56px}
+.rr-find p,.rr-yours p{margin:-6px 0 20px;font-size:18px;line-height:1.4}
+.rr-l2 .rr-yours{display:block;background:var(--red);color:#fff;padding:56px 16px 60px}
+.rr.rr-l2 .rr-yours h2{font-size:50px!important;color:#fff!important}
+.rr-yours form{display:grid;grid-template-columns:1fr auto;max-width:560px}
+.rr-yours input{min-width:0;height:60px;margin:0;padding:0 16px;border:0;border-radius:0;background:#fff;color:var(--ink);font:400 18px/1.2 Roboto,Arial,sans-serif;-webkit-appearance:none}
+.rr-yours button{height:60px;padding:0 26px;border:0;border-radius:0;background:var(--ink);color:#fff;font:500 18px/1 Roboto,Arial,sans-serif;letter-spacing:0;text-transform:none}
+.rr-l2 .rr-offers:not(:empty){display:grid;gap:14px;padding:0 16px 64px}
+}
+@media(max-width:760px){.rr.rr-lite .rr-boxes,.rr.rr-l2 .rr-boxes,.rr.rr-lite #upcoming .rr-boxes,.rr.rr-l2 #under-contract .rr-boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px;margin:0;padding:0;overflow:visible}
+.rr.rr-lite .rr-box:first-child,.rr.rr-lite .rr-box:last-child:nth-child(even),.rr.rr-l2 .rr-box:first-child:nth-last-child(odd){grid-column:1/-1!important}
+.rr.rr-lite .rr-set,.rr.rr-l2 .rr-set{padding:0 16px 60px}
+.rr.rr-lite .rr-set h2,.rr.rr-l2 .rr-set h2{font-size:46px!important;margin-bottom:18px!important}
+.rr.rr-lite #upcoming,.rr.rr-lite .rr-coms,.rr.rr-l2 #under-contract{padding-top:56px}
+.rr.rr-lite .rr-box>b,.rr.rr-l2 .rr-box>b,.rr.rr-lite .rr-box .rr-price,.rr.rr-l2 .rr-box .rr-price{flex:0 0 100%;text-align:left;font-size:22px;line-height:1.05;margin-top:10px}
+.rr.rr-lite .rr-box .rr-price,.rr.rr-l2 .rr-box .rr-price{margin-top:3px}
+.rr-lite .rr-box .rr-where,.rr-l2 .rr-box .rr-where,.rr-lite .rr-box>.rr-specs,.rr-l2 .rr-box>.rr-specs{flex:0 0 100%;font-size:14px!important;line-height:1.35!important;margin-top:4px!important}
+.rr-lite .rr-box>.rr-specs,.rr-l2 .rr-box>.rr-specs{margin-top:0!important}
+.rr-lite .rr-box>.rr-specs:not(:empty):before,.rr-l2 .rr-box>.rr-specs:not(:empty):before{content:none}
+.rr.rr-lite .rr-box:first-child>b,.rr.rr-lite .rr-box:last-child:nth-child(even)>b,.rr.rr-l2 .rr-box:first-child:nth-last-child(odd)>b{flex:1 1 60%;font-size:30px;margin-top:14px}
+.rr.rr-lite .rr-box:first-child .rr-price,.rr.rr-lite .rr-box:last-child:nth-child(even) .rr-price,.rr.rr-l2 .rr-box:first-child:nth-last-child(odd) .rr-price{flex:0 1 auto;font-size:30px;margin-top:14px}
+.rr-lite .rr-box .rr-pic em,.rr-l2 .rr-box .rr-pic em{font-size:12px;padding:6px 8px}
+}
+@media(min-width:761px) and (max-width:1024px){.rr-lite .rr-q4,.rr-lite .rr-find,.rr-l2 .rr-yours{padding-left:var(--g);padding-right:var(--g)}
+.rr-q4>div,.rr-find>div{grid-template-columns:repeat(4,1fr)}
+}
+@media(max-width:360px){.rr.rr-lite .rr-hi h1{font-size:17.6vw!important}
+}
+@media(min-width:761px) and (max-width:1024px){.rr-lite .rr-box>b,.rr-l2 .rr-box>b,.rr-lite .rr-box .rr-price,.rr-l2 .rr-box .rr-price{flex:0 0 100%;text-align:left;font-size:27px;line-height:1.05;margin-top:12px}
+.rr-lite .rr-box .rr-price,.rr-l2 .rr-box .rr-price{margin-top:3px}
+.rr-lite .rr-box .rr-where,.rr-l2 .rr-box .rr-where,.rr-lite .rr-box>.rr-specs,.rr-l2 .rr-box>.rr-specs{flex:0 0 100%;font-size:16px!important;margin-top:4px!important}
+.rr-lite .rr-box>.rr-specs:not(:empty):before,.rr-l2 .rr-box>.rr-specs:not(:empty):before{content:none}
+}
 </style><div class="rr rr-main rr-calm rr-l2">
 <section class="rr-set" id="under-contract" data-hub="Under Contract"><h2>Under contract</h2><div class="rr-boxes"><a class="rr-box" id="3320-mayfield-avenue" data-a="3320 Mayfield Avenue" href="https://www.realtyryan.com/home-search/listings/4435763"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/mayfield-3320.jpg" alt="3320 Mayfield Avenue, Sedgefield" loading="lazy"><em class="rr-status">Under Contract</em></span><b>3320 Mayfield Avenue</b><span><i class="rr-price">$3,200,000</i> · <i class="rr-where">Sedgefield</i></span><span class="rr-specs">5 bed · 5 bath · 4,716 sq ft</span></a><a class="rr-box" id="1115-clawson-court" data-a="1115 Clawson Court" href="https://1115clawson.com/" target="_blank" rel="noopener"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/clawson.jpg" alt="1115 Clawson Court, Charlotte" loading="lazy"><em class="rr-status">Under Contract</em></span><b>1115 Clawson Court</b><span><i class="rr-price">$2,275,000</i> · <i class="rr-where">Charlotte</i></span><span class="rr-specs">4 bed · 5 bath · 4,144 sq ft</span></a><a class="rr-box" id="penthouse-280" data-a="Penthouse 280" href="https://penthouse280.com/" target="_blank" rel="noopener"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/penthouse-steeple.jpg" alt="Penthouse 280, Rosewood at Providence" loading="lazy"><em class="rr-status">Under Contract</em></span><b>Penthouse 280</b><span><i class="rr-price">$1,925,000</i> · <i class="rr-where">Rosewood at Providence</i></span><span class="rr-specs">3 bed · 4 bath · 2,588 sq ft</span></a><a class="rr-box" id="4320-tournette-drive" data-a="4320 Tournette Drive" href="/properties/4320-tournette-drive-indian-land-sc-us-29707-car4420198"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/tournette.jpg" alt="4320 Tournette Drive, Indian Land" loading="lazy"><em class="rr-status">Under Contract</em></span><b>4320 Tournette Drive</b><span><i class="rr-price">$899,000</i> · <i class="rr-where">Indian Land</i></span><span class="rr-specs">5 bed · 4 bath · 3,541 sq ft</span></a><a class="rr-box" id="14125-clearvale-drive" data-a="14125 Clearvale Drive" href="https://14125clearvale.com/" target="_blank" rel="noopener"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/clearvale.jpg" alt="14125 Clearvale Drive, Mint Hill" loading="lazy"><em class="rr-status">Under Contract</em></span><b>14125 Clearvale Drive</b><span><i class="rr-price">$625,000</i> · <i class="rr-where">Mint Hill</i></span><span class="rr-specs">4 bed · 3 bath · 2,316 sq ft</span></a><a class="rr-box" id="4309-the-plaza" data-a="4309 The Plaza" href="https://4309theplaza.com/" target="_blank" rel="noopener"><span class="rr-pic"><img src="https://ryanpalmer-ctrl.github.io/realtyryan-media/img/plaza-4309.jpg" alt="4309 The Plaza, Approved fourplex lot, Charlotte" loading="lazy"><em class="rr-status">Under Contract</em></span><b>4309 The Plaza</b><span><i class="rr-price">$360,000</i> · <i class="rr-where">Approved fourplex lot</i></span><span class="rr-specs">Land</span></a></div></section>
+<div class="rr-offers" data-offers></div>
+<section class="rr-yours"><h2>What's yours worth?</h2><p>I'll look at it myself. No computer estimate.</p><form action="/home-valuation" data-f="sell"><input name="a" type="text" autocomplete="street-address" placeholder="Your street address" aria-label="Your street address"><button>Go</button></form></section>
 <section class="rr-red rr-desk"><h2>What's yours worth?</h2><div class="rr-btns"><a class="rr-btn" href="/home-valuation">Get my home's value</a><a class="rr-btn rr-ghost" href="sms:+15089542159?&amp;body=Hi%20Ryan%2C%20my%20address%20is%20">Text me the address</a></div></section>
 <div class="rr-bar rr-pill"><a href="sms:+15089542159">Text me</a></div>
 </div>

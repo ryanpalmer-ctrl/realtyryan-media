@@ -132,6 +132,8 @@ footer#global-footer#global-footer .rrf p.rrf-who a{font-size:12px!important;lin
 /* neighborhood pages: the write-up lives in each neighborhood's own record */
 .rr-hd{font:400 18px/1.55 Roboto,Arial,sans-serif;color:#231f20;background:#fff;text-align:left;letter-spacing:0;}
 .rr-hd *{box-sizing:border-box;}
+.neighborhood-content:has(.rr-hd){padding:0!important;max-width:none!important;}
+.neighborhood-content .container:has(>.rr-hd),.advanced-editor:has(>.rr-hd){padding:0!important;max-width:none!important;width:100%!important;margin:0!important;}
 .rr-hd section{padding:clamp(56px,6vw,100px) clamp(20px,4vw,64px)!important;margin:0!important;}
 .rr-hd h2{font:400 clamp(44px,5vw,80px)/.96 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;letter-spacing:.012em!important;color:#231f20!important;margin:0!important;text-align:left!important;}
 .rr-hd p,.rr-hd span{margin:0!important;font:inherit!important;color:inherit!important;letter-spacing:0!important;text-transform:none!important;text-align:left!important;}

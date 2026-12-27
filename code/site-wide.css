@@ -44,11 +44,34 @@ body:has(#lp-consent-banner) .rr-hero-in{bottom:92px!important;}body:has(#lp-con
 /* header: charcoal in place of black */
 nav#global-navbar#global-navbar.scroll{background:#231f20!important;background-color:#231f20!important;}
 /* slide-out menu */
-#global-sidemenu.sidemenu{background:#231f20!important;}
-#global-sidemenu.sidemenu .title{font:400 18px/1.4 Roboto,sans-serif!important;text-transform:none!important;letter-spacing:0!important;opacity:.7!important;}
-#global-sidemenu.sidemenu .option{margin:0!important;}
-#global-sidemenu.sidemenu .option a{font:400 clamp(38px,3.6vw,56px)/1.18 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;letter-spacing:.01em!important;color:#fff!important;}
-#global-sidemenu.sidemenu .option a:hover{color:#ed2127!important;}
+#global-sidemenu.sidemenu{background:#231f20!important;overflow-y:auto!important}
+#global-sidemenu.sidemenu .wrapper{background:#231f20!important;overflow-y:auto!important;height:100%!important;width:100%!important;max-width:none!important;min-height:100%!important;margin:0!important;padding:0!important;display:flex!important;justify-content:flex-end!important;box-sizing:border-box!important}
+#global-sidemenu.sidemenu .holder{position:relative!important;top:auto!important;right:auto!important;left:auto!important;bottom:auto!important;transform:none!important;height:auto!important;max-height:none!important;width:100%!important;max-width:none!important;margin:0!important;padding:26px 24px 34px!important;box-sizing:border-box!important;display:flex!important;flex-direction:column!important;text-align:left!important;align-items:stretch!important;min-height:100vh;min-height:100svh}
+#global-sidemenu.sidemenu .title{flex:0 0 auto!important;font-size:0!important;width:58px!important;height:58px!important;margin:0 0 auto!important;padding:0!important;opacity:1!important;background:#ed2127 url(https://ryanpalmer-ctrl.github.io/realtyryan-media/logos/agency-logo.svg) center/cover no-repeat!important}
+#global-sidemenu.sidemenu .section-options{overflow:visible!important;max-height:none!important;height:auto!important;margin:26px 0!important;padding:0!important;text-align:left!important;display:block!important}
+#global-sidemenu.sidemenu .option{margin:0!important;padding:0!important;text-align:left!important;border-top:1px solid rgba(255,255,255,.17)!important}
+#global-sidemenu.sidemenu .option:last-child{border-bottom:1px solid rgba(255,255,255,.17)!important}
+#global-sidemenu.sidemenu .option a{display:block!important;padding:9px 0 8px!important;font:400 clamp(33px,5.6svh,46px)/1.08 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;letter-spacing:.01em!important;color:#fff!important;text-align:left!important}
+#global-sidemenu.sidemenu .option a[href*="luxury-report"]{color:#ff3b40!important}
+#global-sidemenu.sidemenu .rr-mf{margin:0 0 auto;display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;font:500 16px/1.2 Roboto,Arial,sans-serif}
+#global-sidemenu.sidemenu .rr-mf a{color:#fff!important;text-decoration:none!important}
+#global-sidemenu.sidemenu .rr-mf a:first-child{background:#fff;color:#231f20!important;padding:16px 22px}
+@media(min-width:900px){
+#global-sidemenu.sidemenu .wrapper:before{content:"";position:fixed;left:0;top:0;bottom:0;width:46%;background:url(https://ryanpalmer-ctrl.github.io/realtyryan-media/img/ryan-skyline.jpg) center 22%/cover no-repeat}
+#global-sidemenu.sidemenu .holder{width:54%!important;padding:40px clamp(48px,7vw,120px) 44px!important}
+#global-sidemenu.sidemenu .title{width:74px!important;height:74px!important}
+#global-sidemenu.sidemenu .option a{font-size:clamp(34px,6.1vh,58px)!important;padding:8px 0 7px!important;transition:padding .18s,color .18s}
+#global-sidemenu.sidemenu .option a:hover{padding-left:16px!important;color:#fff!important}
+#global-sidemenu.sidemenu .option:hover{border-top-color:#ed2127!important}
+#global-sidemenu.sidemenu .option a[href*="luxury-report"]:hover{color:#ff3b40!important}
+#global-sidemenu.sidemenu .rr-mf a:hover{color:#ff3b40!important}#global-sidemenu.sidemenu .rr-mf a:first-child:hover{background:#ed2127;color:#fff!important}
+}
+@media(min-width:600px) and (max-width:899px){#global-sidemenu.sidemenu .holder{padding:40px 56px 56px!important}#global-sidemenu.sidemenu .title{width:74px!important;height:74px!important}#global-sidemenu.sidemenu .option a{font-size:58px!important;padding:13px 0 11px!important}#global-sidemenu.sidemenu .rr-mf{font-size:18px}}
+@media(max-width:599px){#global-sidemenu.sidemenu .rr-mf a:first-child{flex:1 1 100%;text-align:center;box-sizing:border-box}}
+@media(max-width:599px) and (max-height:760px){#global-sidemenu.sidemenu .holder{padding:16px 24px 20px!important}#global-sidemenu.sidemenu .title{width:50px!important;height:50px!important}#global-sidemenu.sidemenu .section-options{margin:16px 0!important}#global-sidemenu.sidemenu .option a{font-size:31px!important;padding:7px 0 6px!important}#global-sidemenu.sidemenu .rr-mf a:first-child{padding:14px 20px}}
+/* Luxury Report: red in the top bar */
+nav#global-navbar#global-navbar a[href*="luxury-report"]{background:#ed2127!important;color:#fff!important;padding:9px 13px!important;opacity:1!important}
+nav#global-navbar#global-navbar a[href*="luxury-report"]:hover{background:#fff!important;color:#231f20!important}
 /* footer: minimal, same on every page */
 footer#global-footer{background:#f5f1e9!important;color:#231f20!important;}
 footer#global-footer .footer{background:transparent!important;padding:0!important;}

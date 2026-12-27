@@ -171,6 +171,8 @@ section:has([data-variables*="neighborhoodId"]) .lp-vertical-paddings,section:ha
 .rr-hd .rr-hd-in h2,.rr-hd .rr-hd-in p,.rr-hd .rr-hd-in span,.rr-hd .rr-hd-in .rr-hd-g strong{color:#fff!important;}
 .rr-hd .rr-hd-in p.rr-hd-l{margin-top:12px!important;}
 @media(max-width:760px){.rr-hd .rr-hd-g{grid-template-columns:1fr 1fr!important;gap:26px 16px!important;}.rr-hd .rr-hd-t{grid-template-columns:1fr!important;}.rr-hd .rr-hd-g span{font-size:16px!important;}}
+.rr-hd .rr-hd-m h2{margin-bottom:clamp(22px,2.2vw,36px)!important;}
+.rr-hd section.rr-hd-m{padding-bottom:clamp(8px,1vw,20px)!important;}
 .rr-hd .rr-hd-m .rr-boxes{gap:36px clamp(18px,1.8vw,28px)!important;}
 .rr-hd .rr-hd-m .rr-boxes b{font-size:clamp(28px,2.2vw,38px)!important;}
 @media(min-width:761px){.rr-hd .rr-hd-m .rr-boxes:has(>.rr-box:only-child){grid-template-columns:1fr!important;}

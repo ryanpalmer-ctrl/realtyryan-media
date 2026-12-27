@@ -1,0 +1,54 @@
+{
+ "asof": "2026-12-27",
+ "dates": "12 months to December 27, 2026",
+ "areas": {
+  "intown": {
+   "name": "Myers Park, Eastover, Cotswold and Foxcroft",
+   "n": "9",
+   "mid": "$1.27M",
+   "top": "$3M"
+  },
+  "dilworth": {
+   "name": "Dilworth, Sedgefield and Madison Park",
+   "n": "17",
+   "mid": "$675K",
+   "top": "$2.1M"
+  },
+  "plaza": {
+   "name": "Plaza Midwood and NoDa",
+   "n": "22",
+   "mid": "$385K",
+   "top": "$675K"
+  },
+  "south": {
+   "name": "South Charlotte",
+   "n": "15",
+   "mid": "$650K",
+   "top": "$1.49M"
+  },
+  "cornelius": {
+   "name": "Cornelius",
+   "n": "10",
+   "mid": "$276K",
+   "top": "$3.06M"
+  },
+  "davidson": {
+   "name": "Davidson",
+   "n": "16",
+   "mid": "$415K",
+   "top": "$1.3M"
+  },
+  "huntersville": {
+   "name": "Huntersville",
+   "n": "13",
+   "mid": "$132K",
+   "top": "$3.4M"
+  },
+  "mooresville": {
+   "name": "Mooresville",
+   "n": "40",
+   "mid": "$405K",
+   "top": "$1.81M"
+  }
+ }
+}

@@ -129,4 +129,24 @@ html body nav#global-navbar#global-navbar .hamburger__bars{width:20px!important;
 body:has(.rr-contact) .mobile-contact-wrapper .btn-holder{display:none!important;}
 /* iPhones turn the office number into a link by themselves; keep it the size of the line it sits in */
 footer#global-footer#global-footer .rrf p.rrf-who a{font-size:12px!important;line-height:inherit!important;color:#6b6462!important;display:inline!important;white-space:nowrap!important;}
+/* neighborhood pages: the write-up lives in each neighborhood's own record */
+.rr-hd{font:400 18px/1.55 Roboto,Arial,sans-serif;color:#231f20;background:#fff;text-align:left;letter-spacing:0;}
+.rr-hd *{box-sizing:border-box;}
+.rr-hd section{padding:clamp(56px,6vw,100px) clamp(20px,4vw,64px)!important;margin:0!important;}
+.rr-hd h2{font:400 clamp(44px,5vw,80px)/.96 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;letter-spacing:.012em!important;color:#231f20!important;margin:0!important;text-align:left!important;}
+.rr-hd p,.rr-hd span{margin:0!important;font:inherit!important;color:inherit!important;letter-spacing:0!important;text-transform:none!important;text-align:left!important;}
+.rr-hd .rr-hd-g{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:32px clamp(18px,2.4vw,40px)!important;margin-top:clamp(32px,3.6vw,56px)!important;}
+.rr-hd .rr-hd-g>div{border-top:2px solid #ed2127;padding-top:16px;}
+.rr-hd .rr-hd-g strong{display:block;font:400 clamp(54px,6.2vw,104px)/.92 "Barlow Condensed",sans-serif!important;color:#231f20!important;letter-spacing:0!important;white-space:nowrap;}
+.rr-hd .rr-hd-g strong *{font:inherit!important;color:inherit!important;}
+.rr-hd .rr-hd-g span{display:block;margin-top:8px!important;font-size:18px!important;}
+.rr-hd p.rr-hd-l{margin-top:clamp(32px,3.4vw,52px)!important;font:400 clamp(26px,2.3vw,38px)/1.2 "Barlow Condensed",sans-serif!important;}
+.rr-hd p.rr-hd-s,.rr-hoods p.rr-hd-s{margin-top:18px!important;font-size:14px!important;line-height:1.55!important;color:#6b6462!important;max-width:62em;}
+.rr-hd .rr-hd-t{display:grid!important;grid-template-columns:1fr 1fr!important;gap:44px clamp(32px,6vw,110px)!important;background:#f5f1e9!important;}
+.rr-hd .rr-hd-t h2,.rr-hd .rr-hd-m h2{font-size:clamp(36px,3.2vw,52px)!important;line-height:1!important;}
+.rr-hd .rr-hd-t p{margin-top:16px!important;font-size:clamp(18px,1.4vw,21px)!important;max-width:32em;}
+.rr-hd a.rr-txt{color:#231f20!important;font-weight:500!important;text-decoration:none!important;border-bottom:2px solid #ed2127!important;padding-bottom:3px;}
+.rr-hd .rr-hd-m{display:none!important;}
+.rr-hd .rr-hd-m.rr-on{display:block!important;}
+@media(max-width:760px){.rr-hd .rr-hd-g{grid-template-columns:1fr 1fr!important;gap:26px 16px!important;}.rr-hd .rr-hd-t{grid-template-columns:1fr!important;}.rr-hd .rr-hd-g span{font-size:16px!important;}}
 /* RR 2027 END */

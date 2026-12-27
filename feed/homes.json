@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:33+00:00",
+ "updated": "2026-12-27T01:14+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -10,7 +10,7 @@
    "num": 2750000,
    "hood": "sedgefield",
    "status": "For Sale",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/auburn.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/auburn-front.jpg",
    "rendering": false,
    "href": "https://3321auburnave.com/"
   },
@@ -23,8 +23,8 @@
    "num": 1695500,
    "hood": "cotswold",
    "status": "For Sale",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4433009.jpg",
-   "rendering": false,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/castleton-4420.jpg",
+   "rendering": true,
    "href": "https://www.realtyryan.com/home-search/listings/4433009"
   },
   {
@@ -36,8 +36,8 @@
    "num": 1695500,
    "hood": "cotswold",
    "status": "For Sale",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4433005.jpg",
-   "rendering": false,
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/castleton-4424.jpg",
+   "rendering": true,
    "href": "https://www.realtyryan.com/home-search/listings/4433005"
   },
   {
@@ -49,7 +49,7 @@
    "num": 1300000,
    "hood": "cornelius",
    "status": "Coming Soon",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4450455.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/rio-oro.jpg",
    "rendering": false,
    "href": "https://www.realtyryan.com/home-search/listings/4450455"
   },
@@ -62,7 +62,7 @@
    "num": 850000,
    "hood": "davidson",
    "status": "For Sale",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/fox-ridge.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/fox-ridge.jpg",
    "rendering": false,
    "href": "https://6671foxridge.com/"
   }
@@ -77,7 +77,7 @@
    "num": 3200000,
    "hood": "sedgefield",
    "status": "Under Contract",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4435763.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/mayfield-3320.jpg",
    "rendering": false,
    "href": "https://www.realtyryan.com/home-search/listings/4435763"
   },
@@ -90,7 +90,7 @@
    "num": 2275000,
    "hood": "ashbrook",
    "status": "Under Contract",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/clawson.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/clawson.jpg",
    "rendering": false,
    "href": "https://1115clawson.com/"
   },
@@ -103,7 +103,7 @@
    "num": 1925000,
    "hood": "",
    "status": "Under Contract",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/rosewood.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/penthouse-steeple.jpg",
    "rendering": false,
    "href": "https://penthouse280.com/"
   },
@@ -116,7 +116,7 @@
    "num": 899000,
    "hood": "",
    "status": "Under Contract",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4420198.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/tournette.jpg",
    "rendering": false,
    "href": "https://www.realtyryan.com/home-search/listings/4420198"
   },
@@ -129,7 +129,7 @@
    "num": 625000,
    "hood": "",
    "status": "Under Contract",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/clearvale.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/clearvale.jpg",
    "rendering": false,
    "href": "https://14125clearvale.com/"
   },
@@ -142,7 +142,7 @@
    "num": 360000,
    "hood": "",
    "status": "Under Contract",
-   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/plaza-4309.jpg",
+   "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/img/plaza-4309.jpg",
    "rendering": false,
    "href": "https://4309theplaza.com/"
   }

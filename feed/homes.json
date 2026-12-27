@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:47+00:00",
+ "updated": "2026-12-27T00:08+00:00",
  "sale": [
   {
    "id": "CAR4439530",
@@ -8,6 +8,7 @@
    "specs": "5 bed · 7 bath · 4,523 sq ft",
    "price": "$2,750,000",
    "num": 2750000,
+   "hood": "sedgefield",
    "status": "For Sale",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/auburn.jpg",
    "rendering": false,
@@ -20,6 +21,7 @@
    "specs": "4 bed · 5 bath · 3,674 sq ft",
    "price": "$1,695,500",
    "num": 1695500,
+   "hood": "cotswold",
    "status": "For Sale",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4433009.jpg",
    "rendering": false,
@@ -32,6 +34,7 @@
    "specs": "4 bed · 6 bath · 3,741 sq ft",
    "price": "$1,695,500",
    "num": 1695500,
+   "hood": "cotswold",
    "status": "For Sale",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4433005.jpg",
    "rendering": false,
@@ -44,6 +47,7 @@
    "specs": "Land",
    "price": "$1,300,000",
    "num": 1300000,
+   "hood": "cornelius",
    "status": "Coming Soon",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4450455.jpg",
    "rendering": false,
@@ -56,6 +60,7 @@
    "specs": "3 bed · 4 bath · 3,641 sq ft",
    "price": "$850,000",
    "num": 850000,
+   "hood": "davidson",
    "status": "For Sale",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/fox-ridge.jpg",
    "rendering": false,
@@ -70,6 +75,7 @@
    "specs": "5 bed · 5 bath · 4,716 sq ft",
    "price": "$3,200,000",
    "num": 3200000,
+   "hood": "sedgefield",
    "status": "Under Contract",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4435763.jpg",
    "rendering": false,
@@ -82,6 +88,7 @@
    "specs": "4 bed · 5 bath · 4,144 sq ft",
    "price": "$2,275,000",
    "num": 2275000,
+   "hood": "ashbrook",
    "status": "Under Contract",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/clawson.jpg",
    "rendering": false,
@@ -94,6 +101,7 @@
    "specs": "3 bed · 4 bath · 2,588 sq ft",
    "price": "$1,925,000",
    "num": 1925000,
+   "hood": "",
    "status": "Under Contract",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/rosewood.jpg",
    "rendering": false,
@@ -106,6 +114,7 @@
    "specs": "5 bed · 4 bath · 3,541 sq ft",
    "price": "$899,000",
    "num": 899000,
+   "hood": "",
    "status": "Under Contract",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/mls-CAR4420198.jpg",
    "rendering": false,
@@ -118,6 +127,7 @@
    "specs": "4 bed · 3 bath · 2,316 sq ft",
    "price": "$625,000",
    "num": 625000,
+   "hood": "",
    "status": "Under Contract",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/clearvale.jpg",
    "rendering": false,
@@ -130,6 +140,7 @@
    "specs": "Land",
    "price": "$360,000",
    "num": 360000,
+   "hood": "",
    "status": "Under Contract",
    "img": "https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/img/plaza-4309.jpg",
    "rendering": false,
@@ -140,6 +151,7 @@
   {
    "a": "2001 Radcliffe Ave",
    "builder": "BAAS",
+   "hood": "myers-park",
    "where": "Myers Park",
    "specs": "New construction",
    "price": "Around $7M",
@@ -152,6 +164,7 @@
   {
    "a": "626 Shelton St",
    "builder": "KEEN",
+   "hood": "mammoth-oaks",
    "where": "Mammoth Oaks",
    "specs": "5 bed · 7 bath · 6,835 sq ft",
    "price": "$3,999,000",
@@ -164,6 +177,7 @@
   {
    "a": "924 Poindexter Dr",
    "builder": "KEEN",
+   "hood": "",
    "where": "Freedom Park",
    "specs": "4 bed · 6 bath · 5,754 sq ft",
    "price": "Mid $3Ms",
@@ -176,6 +190,7 @@
   {
    "a": "240 Shoreline Loop",
    "builder": "Hunt Homes",
+   "hood": "mooresville",
    "where": "Lake Norman, Mooresville",
    "specs": "5 bed · 7 bath · 4,174 sq ft",
    "price": "Mid $3Ms",
@@ -188,6 +203,7 @@
   {
    "a": "3208 Mayfield Ave",
    "builder": "KEEN",
+   "hood": "sedgefield",
    "where": "Sedgefield",
    "specs": "5 bed · 6 bath · 5,162 sq ft",
    "price": "Low $3Ms",
@@ -200,6 +216,7 @@
   {
    "a": "3526 Fielding Ave",
    "builder": "Brancer",
+   "hood": "providence-park",
    "where": "Providence Park",
    "specs": "5 bed · 6 bath · 4,933 sq ft",
    "price": "Low $3Ms",
@@ -212,6 +229,7 @@
   {
    "a": "401 Hollis Rd",
    "builder": "KEEN",
+   "hood": "sedgefield",
    "where": "Sedgefield",
    "specs": "5 bed · 6,150 sq ft",
    "price": "Mid $2Ms",
@@ -224,6 +242,7 @@
   {
    "a": "Cedar Lane",
    "builder": "KEEN",
+   "hood": "mammoth-oaks",
    "where": "Mammoth Oaks",
    "specs": "Four new homes",
    "price": "Mid $2Ms",
@@ -239,6 +258,7 @@
   {
    "a": "Melbourne and Marsh",
    "builder": "KEEN",
+   "hood": "sedgefield",
    "where": "Sedgefield",
    "specs": "Six new homes",
    "price": "Low $2Ms",
@@ -254,6 +274,7 @@
   {
    "a": "4805 Murrayhill Rd",
    "builder": "Brancer",
+   "hood": "",
    "where": "Selwyn Park",
    "specs": "5 bed · 3,870 sq ft",
    "price": "$1.6Ms",

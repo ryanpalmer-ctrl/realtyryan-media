@@ -1,0 +1,133 @@
+{
+ "updated": "2026-12-26",
+ "areas": {
+  "sedgefield": {
+   "median": "$1.74M",
+   "days": "7 days",
+   "asking": "53%",
+   "sold": "30",
+   "line": "New houses sold for about $2.53M. Older ones sold for about $1.7M.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "dilworth": {
+   "median": "$1.58M",
+   "days": "5 days",
+   "asking": "57%",
+   "sold": "79",
+   "line": "19 of the 79 sold for $2 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "myers-park": {
+   "median": "$2.3M",
+   "days": "7 days",
+   "asking": "52%",
+   "sold": "120",
+   "line": "New houses sold for about $4.15M. Older ones sold for about $2.18M.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "eastover": {
+   "median": "$2.8M",
+   "days": "11 days",
+   "asking": "24%",
+   "sold": "33",
+   "line": "24 of the 33 sold for $2 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "cotswold": {
+   "median": "$1.6M",
+   "days": "21 days",
+   "asking": "48%",
+   "sold": "82",
+   "line": "New houses sold for about $2.39M. Older ones sold for about $1.4M.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "providence-park": {
+   "median": "$1.78M",
+   "days": "2 days",
+   "asking": "65%",
+   "sold": "17",
+   "line": "New houses sold for about $2.75M. Older ones sold for about $1.1M.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "foxcroft": {
+   "median": "$2.25M",
+   "days": "21 days",
+   "asking": "44%",
+   "sold": "25",
+   "line": "13 of the 25 sold for $2 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "southpark": {
+   "median": "$1.2M",
+   "days": "3 days",
+   "asking": "53%",
+   "sold": "106",
+   "line": "23 of the 106 sold for $2 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "mammoth-oaks": {
+   "median": "$3.05M",
+   "days": "22 days",
+   "asking": "43%",
+   "sold": "7",
+   "line": "5 of the 7 sold for $2 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "madison-park": {
+   "median": "$713K",
+   "days": "3 days",
+   "asking": "58%",
+   "sold": "92",
+   "line": "New houses sold for about $1.35M. Older ones sold for about $685K.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "ashbrook": {
+   "median": "$1.3M",
+   "days": "4 days",
+   "asking": "53%",
+   "sold": "15",
+   "line": "5 of the 15 sold for $2 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "plaza-midwood": {
+   "median": "$994K",
+   "days": "10 days",
+   "asking": "53%",
+   "sold": "118",
+   "line": "New houses sold for about $1.81M. Older ones sold for about $960K.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "mooresville": {
+   "median": "$525K",
+   "days": "33 days",
+   "asking": "35%",
+   "sold": "1,395",
+   "line": "243 of them sold for $1 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "cornelius": {
+   "median": "$750K",
+   "days": "22 days",
+   "asking": "30%",
+   "sold": "359",
+   "line": "128 of them sold for $1 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "davidson": {
+   "median": "$798K",
+   "days": "21 days",
+   "asking": "35%",
+   "sold": "272",
+   "line": "104 of them sold for $1 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  },
+  "huntersville": {
+   "median": "$600K",
+   "days": "20 days",
+   "asking": "42%",
+   "sold": "1,105",
+   "line": "98 of them sold for $1 million or more.",
+   "dates": "December 26, 2025 through December 26, 2026"
+  }
+ }
+}

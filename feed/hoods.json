@@ -103,7 +103,14 @@
    "asking": "35%",
    "sold": "1,395",
    "line": "243 of them sold for $1 million or more.",
-   "dates": "December 26, 2025 through December 26, 2026"
+   "dates": "December 26, 2025 through December 26, 2026",
+   "inside": {
+    "name": "The Point",
+    "average": "$2.43M",
+    "days": "25 days",
+    "top": "$5.9M",
+    "sold": "53"
+   }
   },
   "cornelius": {
    "median": "$750K",
@@ -111,7 +118,14 @@
    "asking": "30%",
    "sold": "359",
    "line": "128 of them sold for $1 million or more.",
-   "dates": "December 26, 2025 through December 26, 2026"
+   "dates": "December 26, 2025 through December 26, 2026",
+   "inside": {
+    "name": "The Peninsula",
+    "average": "$2.21M",
+    "days": "26 days",
+    "top": "$5M",
+    "sold": "40"
+   }
   },
   "davidson": {
    "median": "$798K",

@@ -131,7 +131,7 @@ body:has(.rr-contact) .mobile-contact-wrapper .btn-holder{display:none!important
 footer#global-footer#global-footer .rrf p.rrf-who a{font-size:12px!important;line-height:inherit!important;color:#6b6462!important;display:inline!important;white-space:nowrap!important;}
 /* neighborhood hero */
 section:has(>.image-page-introduction-container),section:has(.image-page-introduction-container){background-position:50% 42%!important;--gradient-color:rgba(0,0,0,0)!important;}
-section:has(.image-page-introduction-container) .overlay-component{opacity:1!important;background:linear-gradient(180deg,rgba(20,16,16,.42) 0,rgba(20,16,16,0) 24%,rgba(20,16,16,0) 48%,rgba(20,16,16,.66) 100%)!important;}
+section:has(.image-page-introduction-container) .overlay-component{opacity:1!important;background:linear-gradient(180deg,rgba(20,16,16,.78) 0,rgba(20,16,16,.5) 13%,rgba(20,16,16,0) 30%,rgba(20,16,16,0) 48%,rgba(20,16,16,.66) 100%)!important;}
 section .image-page-introduction-container.image-page-introduction-container{height:min(76vh,780px)!important;min-height:460px!important;align-items:flex-end!important;justify-content:flex-start!important;padding:0 clamp(20px,4vw,64px) clamp(26px,3.6vw,56px)!important;}
 section .image-page-introduction-container .text-container.text-container{text-align:left!important;max-width:none!important;width:100%!important;margin:0!important;padding:0!important;}
 section .image-page-introduction-container .text-container.text-container h1.title{font:400 clamp(66px,11.4vw,200px)/.84 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;letter-spacing:.012em!important;color:#fff!important;margin:0!important;text-align:left!important;}

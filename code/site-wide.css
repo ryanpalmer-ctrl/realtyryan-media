@@ -138,6 +138,14 @@ section .image-page-introduction-container .text-container.text-container h1.tit
 section .image-page-introduction-container .short-description:empty{display:none!important;}
 @media(max-width:760px){section .image-page-introduction-container.image-page-introduction-container{height:62vh!important;min-height:400px!important;}section .image-page-introduction-container .text-container.text-container h1.title{font-size:clamp(58px,18vw,96px)!important;}}
 /* end hood hero */
+/* neighborhood listings: photos first, no filter form */
+section:has([data-variables*="neighborhoodId"]) .lp-vertical-paddings,section:has([data-variables*="neighborhoodId"]) .properties-grid{padding-top:clamp(48px,6vw,96px)!important;padding-bottom:clamp(20px,2vw,32px)!important;}
+[data-variables*="neighborhoodId"] .lp-container{max-width:none!important;width:100%!important;padding-left:clamp(20px,4vw,64px)!important;padding-right:clamp(20px,4vw,64px)!important;}
+[data-variables*="neighborhoodId"] .lp-title-group{text-align:left!important;margin:0 0 clamp(20px,2.4vw,36px)!important;max-width:none!important;}
+[data-variables*="neighborhoodId"] .lp-title-group h2.title{font:400 clamp(40px,5vw,76px)/.96 "Barlow Condensed",sans-serif!important;text-transform:uppercase!important;letter-spacing:.012em!important;text-align:left!important;margin:0!important;}
+[data-variables*="neighborhoodId"] form.filters{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;visibility:hidden!important;margin:0!important;}
+[data-variables*="neighborhoodId"] .filters__toggle,[data-variables*="neighborhoodId"] .js-open-filters,[data-variables*="neighborhoodId"] .filters-toggle{display:none!important;}
+/* end hood listings */
 /* neighborhood pages: the write-up lives in each neighborhood's own record */
 .rr-hd{font:400 18px/1.55 Roboto,Arial,sans-serif;color:#231f20;background:#fff;text-align:left;letter-spacing:0;}
 .rr-hd *{box-sizing:border-box;}

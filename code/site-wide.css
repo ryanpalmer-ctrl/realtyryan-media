@@ -224,3 +224,23 @@ section:has(+section .terms-and-conditions) h1{text-align:left!important;font-si
 .terms-and-conditions__title{display:none!important;}
 section>.lp-container:has(>.terms-and-conditions){max-width:none!important;margin:0!important;padding-left:clamp(20px,4vw,64px)!important;padding-right:20px!important;}
 /* RR 2027 END */
+
+/* neighborhood pages: sales by price, the first week, and three short answers (12/27/26) */
+.rr-hd .rr-hd-p table{width:100%!important;border-collapse:collapse!important;margin:clamp(26px,3vw,44px) 0 0!important;border:0!important;background:none!important;}
+.rr-hd .rr-hd-p th,.rr-hd .rr-hd-p td{border:0!important;border-top:1px solid #d8d2c8!important;padding:16px 12px 14px 0!important;text-align:left!important;vertical-align:baseline!important;color:#231f20!important;background:none!important;font:400 clamp(17px,1.3vw,20px)/1.3 Roboto,Arial,sans-serif!important;letter-spacing:0!important;text-transform:none!important;}
+.rr-hd .rr-hd-p thead th{border-top:0!important;font-size:14px!important;color:#6b6462!important;padding:0 12px 10px 0!important;}
+.rr-hd .rr-hd-p tbody th{font:400 clamp(28px,2.4vw,40px)/1 "Barlow Condensed",sans-serif!important;width:38%;}
+.rr-hd .rr-hd-p tbody tr:last-child>*{border-bottom:1px solid #d8d2c8!important;}
+.rr-hd section.rr-hd-p{padding-top:0!important;}
+.rr-hd .rr-hd-w{background:#231f20!important;}
+.rr-hd .rr-hd-w h2,.rr-hd .rr-hd-w p,.rr-hd .rr-hd-w span,.rr-hd .rr-hd-w strong{color:#fff!important;}
+.rr-hd .rr-hd-w>div{display:grid!important;grid-template-columns:1fr 1fr!important;gap:28px clamp(24px,5vw,90px)!important;margin-top:clamp(28px,3.2vw,48px)!important;}
+.rr-hd .rr-hd-w>div p{border-top:2px solid #ed2127!important;padding-top:16px!important;}
+.rr-hd .rr-hd-w strong{display:block;font:400 clamp(72px,9vw,150px)/.9 "Barlow Condensed",sans-serif!important;}
+.rr-hd .rr-hd-w>div span{display:block;margin-top:10px!important;font-size:18px!important;max-width:24em;}
+.rr-hd section.rr-hd-q{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:34px clamp(28px,4vw,72px)!important;}
+.rr-hd .rr-hd-q h3{font:400 clamp(28px,2.3vw,38px)/1.05 "Barlow Condensed",sans-serif!important;color:#231f20!important;margin:0!important;letter-spacing:0!important;text-transform:none!important;text-align:left!important;}
+.rr-hd .rr-hd-q div p{margin-top:14px!important;}
+.rr-hd p.rr-hd-by{grid-column:1/-1;font-size:15px!important;color:#6b6462!important;}
+.rr-hd p.rr-hd-by a{color:#231f20!important;text-decoration:underline!important;text-underline-offset:3px;}
+@media(max-width:760px){.rr-hd section.rr-hd-q{grid-template-columns:1fr!important;}.rr-hd .rr-hd-w>div{gap:20px!important;}.rr-hd .rr-hd-w>div span{font-size:16px!important;}.rr-hd .rr-hd-p thead th:last-child,.rr-hd .rr-hd-p td:last-child{padding-right:0!important;}.rr-hd .rr-hd-p thead th{font-size:13px!important;}}

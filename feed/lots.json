@@ -2,22 +2,40 @@
  "asof": "2026-12-27",
  "dates": "12 months to December 27, 2026",
  "areas": {
-  "intown": {
-   "name": "Myers Park, Eastover, Cotswold and Foxcroft",
+  "myers": {
+   "name": "Myers Park",
    "n": "9",
-   "mid": "$1.27M",
+   "mid": "$1.61M",
    "top": "$3M"
   },
+  "east": {
+   "name": "Eastover, Cotswold and Foxcroft",
+   "n": "3",
+   "mid": "$1.1M",
+   "top": "$2.25M"
+  },
   "dilworth": {
-   "name": "Dilworth, Sedgefield and Madison Park",
-   "n": "17",
-   "mid": "$675K",
-   "top": "$2.1M"
+   "name": "Dilworth",
+   "n": "3",
+   "mid": "$624K",
+   "top": "$625K"
+  },
+  "ash": {
+   "name": "Ashbrook, Clawson Village and Selwyn Park",
+   "n": "4",
+   "mid": "$563K",
+   "top": "$862K"
   },
   "plaza": {
-   "name": "Plaza Midwood and NoDa",
-   "n": "22",
-   "mid": "$385K",
+   "name": "Plaza Midwood",
+   "n": "5",
+   "mid": "$525K",
+   "top": "$539K"
+  },
+  "villa": {
+   "name": "Villa Heights and Belmont",
+   "n": "7",
+   "mid": "$428K",
    "top": "$675K"
   },
   "south": {
@@ -28,8 +46,8 @@
   },
   "cornelius": {
    "name": "Cornelius",
-   "n": "10",
-   "mid": "$276K",
+   "n": "9",
+   "mid": "$248K",
    "top": "$3.06M"
   },
   "davidson": {
@@ -41,14 +59,14 @@
   "huntersville": {
    "name": "Huntersville",
    "n": "13",
-   "mid": "$132K",
+   "mid": "$133K",
    "top": "$3.4M"
   },
   "mooresville": {
    "name": "Mooresville",
    "n": "40",
    "mid": "$405K",
-   "top": "$1.81M"
+   "top": "$1.82M"
   }
  }
 }

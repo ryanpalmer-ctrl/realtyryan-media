@@ -48,9 +48,9 @@
   "myers-park": {
    "median": "$2.3M",
    "days": "7 days",
-   "asking": "52%",
-   "sold": "120",
-   "line": "New houses sold for about $4.15M. Older ones sold for about $2.18M.",
+   "asking": "53%",
+   "sold": "121",
+   "line": "New houses sold for about $4.15M. Older ones sold for about $2.2M.",
    "dates": "December 28, 2025 through December 28, 2026",
    "updated": "December 28, 2026",
    "an": "7",
@@ -59,13 +59,13 @@
    "bd": "3 days",
    "cn": "35",
    "cd": "12 days",
-   "dn": "36",
+   "dn": "37",
    "dd": "16 days",
    "fast": "101%",
    "slow": "92%",
-   "qprice": "The typical house sold for $2.3M in the past 12 months, which works out to about $606 a square foot. The highest sale was $6.6M.",
-   "qsize": "The typical one that sold was about 3,850 square feet and built around 1950. 6 of the 120 were new, and those went for about $4.15M.",
-   "qtime": "Half were under contract within 7 days. 53% went in the first week. 52% sold for the asking price or more."
+   "qprice": "The typical house sold for $2.3M in the past 12 months, which works out to about $608 a square foot. The highest sale was $7M.",
+   "qsize": "The typical one that sold was about 3,850 square feet and built around 1950. 6 of the 121 were new, and those went for about $4.15M.",
+   "qtime": "Half were under contract within 7 days. 53% went in the first week. 53% sold for the asking price or more."
   },
   "eastover": {
    "median": "$2.8M",
@@ -263,7 +263,7 @@
    "median": "$525K",
    "days": "33 days",
    "asking": "35%",
-   "sold": "1,395",
+   "sold": "1,397",
    "line": "243 of them sold for $1 million or more.",
    "dates": "December 28, 2025 through December 28, 2026",
    "inside": {
@@ -274,7 +274,7 @@
     "sold": "53"
    },
    "updated": "December 28, 2026",
-   "an": "1,152",
+   "an": "1,154",
    "ad": "34 days",
    "bn": "169",
    "bd": "26 days",
@@ -285,7 +285,7 @@
    "fast": "100%",
    "slow": "93%",
    "qprice": "The typical house sold for $525K in the past 12 months, which works out to about $210 a square foot. The highest sale was $9.2M.",
-   "qsize": "The typical one that sold was about 2,650 square feet and built around 2005. 258 of the 1,395 were new, and those went for about $525K.",
+   "qsize": "The typical one that sold was about 2,650 square feet and built around 2005. 259 of the 1,397 were new, and those went for about $525K.",
    "qtime": "Half were under contract within 33 days. 26% went in the first week. 35% sold for the asking price or more."
   },
   "cornelius": {

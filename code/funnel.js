@@ -2,6 +2,7 @@
    Leads go to the Google Form behind ~/Claude/bin/site_leads.py, which emails Ryan within about 5 minutes. Computers keep the plain links. */
 (function(){if(window.rrF||!window.HTMLDialogElement)return;window.rrF=1;
 var small=window.matchMedia('(max-width:1024px)'),FEED='https://ryanpalmer-ctrl.github.io/realtyryan-media/feed/',SMS='sms:+15089542159',
+VCF='https://cdn.jsdelivr.net/gh/ryanpalmer-ctrl/realtyryan-media@de11c447954fccfb3d3de82546674450ac2f8b04/card/ryan-palmer.vcf', /* same file as realtyryan.com/card, link comes from card.py */
 FORM='https://docs.google.com/forms/d/e/1FAIpQLSePlPz0Ip5nCqgzmkyTAgdCnlXImIb8WXJYG2Lyh9CCRl5jKg/formResponse',E={email:'entry.1840881751',name:'entry.1998878921',property:'entry.1366760277',doc:'entry.206331157'};
 var RANGE={'Under $1M':[0,1e6],'$1M to $2M':[1e6,2e6],'$2M to $4M':[2e6,4e6],'$4M and up':[4e6,1e12]};
 /* the questions: [name for Ryan, question, answers]. No answers = they type it */
@@ -64,6 +65,7 @@ var b=new URLSearchParams();b.set(E.email,who.email);b.set(E.name,who.name);b.se
 function done(){var first=who.name.split(' ')[0],out=[el('h2','f-h','Got it, '+first+'.')],t=el('a','f-go','Text me now'),bits=[Q[s.kind].label.toLowerCase(),s.home&&s.home.a].concat(said()).filter(Boolean);s.back=null;
 if(s.offer){var o=el('a','f-go','Open '+s.offer.title);o.href=s.offer.file;o.target='_blank';o.rel='noopener';out.push(el('p','f-sum',"It's ready for you."),o)}
 else{out.push(el('p','f-sum',s.kind==='show'?"I'll get back to you with a time.":"This came straight to me. I'll reach out soon."));t.href=SMS+'?&body='+encodeURIComponent('Hi Ryan, this is '+who.name+'. '+(s.home?'I just asked about '+s.home.a+'.':'I just filled this out on your website: '+bits.slice(1).join(', ')+'.'));out.push(t)}
+var v=el('a','f-go f-o','Save my contact');v.href=VCF;v.addEventListener('click',function(){track('save_contact',{kind:s.kind})});out.push(v);
 out.push(btn('f-go f-o','Keep looking',close));
 var list=s.kind==='buy'?fits(s.ans[0][1]):[];if(list.length){var w=el('div','f-fit');w.appendChild(el('h3','','These fit your price'));list.forEach(function(h){var r=btn('f-row','',function(){home(h)}),i=el('img'),x=el('div');i.src=h.img;i.alt='';x.appendChild(el('b','',h.a));x.appendChild(el('span','',h.price+' · '+h.where));r.appendChild(i);r.appendChild(x);w.appendChild(r)});out.push(w)}
 show(out,100)}
